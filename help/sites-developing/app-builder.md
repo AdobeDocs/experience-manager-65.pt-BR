@@ -1,17 +1,15 @@
 ---
-title: Extensão [!DNL Adobe Experience Manager] 6.5 usando o Adobe Developer App Builder.
-description: Extensão [!DNL Adobe Experience Manager] 6.5 usando o Adobe Developer App Builder.
+title: Estendendo o [!DNL Adobe Experience Manager] 6.5 usando o Adobe Developer App Builder.
+description: Estendendo o [!DNL Adobe Experience Manager] 6.5 usando o Adobe Developer App Builder.
 exl-id: 8221c2db-82d4-43df-ad38-e8e7831541ac
 solution: Experience Manager, Experience Manager Sites
 feature: Developing
 role: Developer
 source-git-commit: f96b178ae84b4b930b59e36d4994970682c53dbd
 workflow-type: tm+mt
-source-wordcount: '477'
+source-wordcount: '528'
 ht-degree: 0%
-
 ---
-
 # Extensão do [!DNL Adobe Experience Manager] usando o Adobe Developer App Builder {#extend-using-app-builder}
 
 ## O que é o App Builder para AEM {#project-appbuilder}
@@ -28,7 +26,7 @@ O App Builder fornece uma maneira de os clientes estenderem facilmente o Adobe E
 
 >[!NOTE]
 >
->Para clientes do AEM as a Cloud Service que desejam usar o App Builder, consulte [Extensão do Adobe Experience Manager as a Cloud Service usando o Adobe Developer App Builder](https://experienceleague.adobe.com/docs/experience-manager-65/developing/extending-aem/app-builder.html?lang=pt-BR).
+>Para clientes do AEM as a Cloud Service que desejam usar o App Builder, consulte [Extensão do Adobe Experience Manager as a Cloud Service usando o Adobe Developer App Builder](https://experienceleague.adobe.com/docs/experience-manager-65/developing/extending-aem/app-builder.html).
 
 ## Arquitetura {#architecture}
 
@@ -37,7 +35,7 @@ Em vez de uma solução pronta para uso, a Adobe Developer App Builder fornece u
 * Adobe Developer Console — Para microsserviços personalizados e desenvolvimento de extensões, permite que os desenvolvedores criem e gerenciem projetos enquanto acessam todas as ferramentas e APIs necessárias para criar plug-ins e integrações.
 * Ferramentas do desenvolvedor — Ferramentas de código aberto, SDKs e bibliotecas para permitir que os desenvolvedores criem facilmente extensões e integrações personalizadas. Use o React Spectrum (kit de ferramentas da interface do Adobe) para ter uma interface comum para todos os aplicativos da Adobe.
 * Serviços — I/O Runtime para hospedar a infraestrutura na plataforma sem servidor da Adobe e I/O Events para integrações baseadas em eventos. A Adobe também oferece suporte pronto para armazenar dados e arquivos.
-* Adobe Experience Cloud — os desenvolvedores podem enviar extensões e integrações para publicação em sua organização da Experience Cloud. Em seguida, os administradores do sistema podem revisar, gerenciar e aprovar essas extensões. Depois de publicadas, suas ferramentas e extensões personalizadas do App Builder podem ser encontradas junto com outros aplicativos da Adobe Experience Cloud.
+* Adobe Experience Cloud — Os desenvolvedores podem enviar extensões e integrações para publicação em sua organização da Experience Cloud. Em seguida, os administradores do sistema podem revisar, gerenciar e aprovar essas extensões. Depois de publicadas, suas ferramentas e extensões personalizadas do App Builder podem ser encontradas junto com outros aplicativos da Adobe Experience Cloud.
 
 O diagrama a seguir ilustra como um aplicativo padrão criado no App Builder usa essas funcionalidades:
 

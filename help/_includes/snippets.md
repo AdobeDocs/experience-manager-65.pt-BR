@@ -1,20 +1,19 @@
 ---
 source-git-commit: bd29ae46ead836e16362ad3a9a63bb31548415ff
 workflow-type: tm+mt
-source-wordcount: '109'
-ht-degree: 0%
-
+source-wordcount: '111'
+ht-degree: 75%
 ---
 # Trechos {#snippets}
 
-## O Editor universal é preferível ao Editor SPA {#ue-over-spa}
+## O editor universal possui preferência em relação ao editor de SPA {#ue-over-spa}
 
 >[!IMPORTANT]
 >
->O Editor de SPA [&#x200B; foi descontinuado para novos projetos.](/help/sites-developing/spa-editor-deprecation.md) Ele ainda é suportado pela Adobe para projetos existentes, mas não deve ser usado para novos projetos. Os editores preferidos para gerenciar conteúdo headless no AEM agora são:
+>O Editor de SPA [foi descontinuado para novos projetos.](/help/sites-developing/spa-editor-deprecation.md) Ele continuará funcionando com projetos existentes da Adobe, mas não deve ser usado para novos projetos. Os editores preferidos para gerenciar conteúdo headless no AEM agora são:
 >
->* [O Editor Universal](/help/sites-developing/universal-editor/introduction.md) para editar visualmente o conteúdo headless.
->* [O Editor de Fragmento de Conteúdo](/help/sites-developing/universal-editor/introduction.md) para edição baseada em formulário de conteúdo headless.
+>* O [editor universal](/help/sites-developing/universal-editor/introduction.md) para editar conteúdo headless visualmente.
+>* O [editor de fragmentos de conteúdo](/help/sites-developing/universal-editor/introduction.md) para editar conteúdo headless com base em formulários.
 
 ## O Editor universal é preferível em relação ao móvel {#ue-over-mobile}
 
@@ -22,5 +21,5 @@ ht-degree: 0%
 >
 >As novas instalações do AEM 6.5 não são compatíveis com a funcionalidade de aplicativos do AEM Mobile. Os editores preferidos para gerenciar conteúdo headless no AEM agora são:
 >
->* [O Editor Universal](/help/sites-developing/universal-editor/introduction.md) para editar visualmente o conteúdo headless.
->* [O Editor de Fragmento de Conteúdo](/help/sites-developing/universal-editor/introduction.md) para edição baseada em formulário de conteúdo headless.
+>* O [editor universal](/help/sites-developing/universal-editor/introduction.md) para editar conteúdo headless visualmente.
+>* O [editor de fragmentos de conteúdo](/help/sites-developing/universal-editor/introduction.md) para editar conteúdo headless com base em formulários.
