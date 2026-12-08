@@ -46,9 +46,9 @@ Ao criar usuários, você pode adicioná-los a grupos e atribuir funções a ele
 1. (Opcional) Para adicionar o usuário a um grupo, clique em **[!UICONTROL Localizar Grupos]** e execute estas tarefas:
 
    * Na caixa **[!UICONTROL Localizar]**, digite todo o nome do grupo ou parte dele.
-   * Selecione o domínio a ser pesquisado, selecione o número de itens a serem exibidos e clique em **[!UICONTROL Localizar]**.
+   * Select o domínio a ser pesquisado, selecione o número de itens a serem exibidos e clique em **[!UICONTROL Localizar]**.
    * (Opcional) Para exibir detalhes do grupo, selecione o nome do grupo e clique em **[!UICONTROL OK]** para retornar à página de resultados da pesquisa.
-   * Marque a caixa de seleção do grupo e clique em **[!UICONTROL OK]**.
+   * Marque a caixa de seleção para o grupo e clique em **[!UICONTROL OK]**.
    * Clique em **[!UICONTROL Avançar]**.
 
 1. (Opcional) Para atribuir funções ao usuário, clique em **[!UICONTROL Localizar Funções]**, marque a caixa de seleção das funções a serem atribuídas e clique em **[!UICONTROL OK]**.
@@ -62,7 +62,7 @@ Ao criar usuários, você pode adicioná-los a grupos e atribuir funções a ele
 
 Especifique as configurações a seguir ao criar ou editar um usuário.
 
-**Nome Canônico:** (Obrigatório) Identificador exclusivo do usuário. Cada usuário e grupo em um domínio deve ter um nome canônico exclusivo. Marque a caixa de seleção Gerado pelo Sistema para permitir que o Gerenciamento de Usuários atribua um valor exclusivo ou desmarque a caixa de seleção e especifique um valor personalizado para o Nome Canônico.
+**Nome Canônico:** (Obrigatório) Identificador exclusivo do usuário. Cada usuário e grupo em um domínio deve ter um nome canônico exclusivo. Marque a caixa de seleção Gerado pelo sistema para permitir que o Gerenciamento de usuários atribua um valor exclusivo ou desmarque a caixa de seleção e especifique um valor personalizado para o Nome canônico.
 
 Evite usar caracteres de sublinhado (_) em nomes canônicos, por exemplo, `sample_user`. Quando você pesquisa usuários com base em seus nomes canônicos, os que contêm caracteres sublinhados não são retornados.
 
@@ -139,7 +139,7 @@ Evite criar nomes de usuário que comecem com um sinal numérico (#). A execuç�
    * Na caixa **[!UICONTROL Localizar]**, digite seus critérios de pesquisa.
    * Na lista **[!UICONTROL Usando]**, selecione **[!UICONTROL Nome]**, **[!UICONTROL Email]** ou **[!UICONTROL ID de Usuário]**.
    * Na **[!UICONTROL Lista de entrada]**, selecione **[!UICONTROL Usuários]**.
-   * Selecione o domínio, selecione o número de itens a serem exibidos e clique em **[!UICONTROL Localizar]**.
+   * Select o domínio, selecione o número de itens a serem exibidos e clique em **[!UICONTROL Localizar]**.
 
 1. Clique no usuário para editar.
 1. Para um usuário que faça parte de um domínio local ou híbrido, na guia **[!UICONTROL Detalhes]**, edite as **[!UICONTROL Configurações Gerais]** e as **[!UICONTROL Configurações de Logon]** e clique em **[!UICONTROL Salvar]**. Para obter detalhes sobre as configurações, consulte [Configurações do usuário](adding-configuring-users.md#user-settings). Não é possível editar as configurações gerais e de login de um usuário que pertença a um domínio enterprise.
@@ -168,9 +168,9 @@ Evite criar nomes de usuário que comecem com um sinal numérico (#). A execuç�
    * Na caixa **[!UICONTROL Localizar]**, digite seus critérios de pesquisa.
    * Na lista **[!UICONTROL Usando]**, selecione **[!UICONTROL Nome]**, **[!UICONTROL Email]** ou **[!UICONTROL ID de Usuário]**.
    * Na **[!UICONTROL Lista de entrada]**, selecione **[!UICONTROL Usuários]**.
-   * Selecione o domínio, selecione o número de itens a serem exibidos e clique em **[!UICONTROL Localizar]**.
+   * Select o domínio, selecione o número de itens a serem exibidos e clique em **[!UICONTROL Localizar]**.
 
-1. Marque a caixa de seleção do usuário, clique em **[!UICONTROL Excluir]** e em **[!UICONTROL OK]**.
+1. Marque a caixa de seleção do usuário no Select, clique em **[!UICONTROL Excluir]** e em **[!UICONTROL OK]**.
 
 >[!NOTE]
 >

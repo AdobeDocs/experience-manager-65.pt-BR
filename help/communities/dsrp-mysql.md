@@ -89,7 +89,7 @@ Quando o MySQL Workbench é iniciado pela primeira vez, a menos que já esteja e
 
 ### Novas Configurações de Conexão {#new-connection-settings}
 
-1. Selecione o ícone `+` à direita de `MySQL Connections`.
+1. Select o ícone `+` à direita de `MySQL Connections`.
 1. Na caixa de diálogo `Setup New Connection`, insira os valores apropriados para sua plataforma
 
    Para fins de demonstração, com a instância AEM do autor e o MySQL no mesmo servidor:
@@ -101,7 +101,7 @@ Quando o MySQL Workbench é iniciado pela primeira vez, a menos que já esteja e
    * Senha: `no password by default`
    * Esquema Padrão: `leave blank`
 
-1. Selecione `Test Connection` para verificar a conexão com o serviço MySQL em execução
+1. Select `Test Connection` para verificar a conexão com o serviço MySQL em execução
 
 **Notas**:
 
@@ -126,17 +126,17 @@ O script SQL é obtido do repositório do AEM:
 
    * Por exemplo, [http://localhost:4502/crx/de](http://localhost:4502/crx/de)
 
-1. Selecione a pasta /libs/social/config/datastore/dsrp/schema
+1. Select na pasta /libs/social/config/datastore/dsrp/schema
 1. Baixar `init-schema.sql`
 
    ![esquema-banco-de-dados-crxde](assets/database-schema-crxde.png)
 
 Um método para baixar o esquema é:
 
-* Selecione o nó `jcr:content` para o arquivo sql
+* Select o nó `jcr:content` do arquivo sql
 * Observe que o valor da propriedade `jcr:data` é um link de exibição
 
-* Selecione o link de exibição para salvar os dados em um arquivo local
+* Select exibe o link para salvar os dados em um arquivo local
 
 ### Criar o banco de dados DSRP {#create-the-dsrp-database}
 
@@ -149,7 +149,7 @@ Se o nome do banco de dados for alterado no script, altere-o também na [configu
 No MySQL Workbench
 
 * No menu suspenso Arquivo, selecione a opção **[!UICONTROL Abrir Script SQL]**
-* Selecionar o script `init_schema.sql` baixado
+* Select o script `init_schema.sql` baixado
 
 ![select-sql-script](assets/select-sql-script.png)
 
@@ -182,7 +182,7 @@ Quando o MySQL é executado em um servidor diferente do AEM, o nome do host do s
   * Por exemplo, [http://localhost:4502/system/console/configMgr](http://localhost:4502/system/console/configMgr)
 
 * Localizar o `Day Commons JDBC Connections Pool`
-* Selecione o ícone `+` para criar uma configuração de conexão.
+* Select o ícone `+` para criar uma configuração de conexão.
 
   ![configurar-jdbc-conexão](assets/configure-jdbc-connection.png)
 

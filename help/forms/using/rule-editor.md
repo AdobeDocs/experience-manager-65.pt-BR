@@ -356,10 +356,10 @@ Para criar uma função personalizada, consulte [funções personalizadas no edi
 
 Para definir uma regra baseada em um modelo de dados de formulário:
 
-1. Selecione **Saída de Serviço** na lista suspensa.
-1. Selecione o objeto de modelo de dados.
-1. Selecione uma propriedade de objeto de modelo de dados na lista suspensa **Valor de Exibição**. O número de caixas de seleção no formulário adaptável é derivado do número de instâncias definidas para essa propriedade no banco de dados.
-1. Selecione uma propriedade de objeto de modelo de dados na lista suspensa **Salvar Valor**.
+1. Select **Saída de Serviço** na lista suspensa.
+1. Select o objeto de modelo de dados.
+1. Select uma propriedade de objeto de modelo de dados da lista suspensa **Valor de Exibição**. O número de caixas de seleção no formulário adaptável é derivado do número de instâncias definidas para essa propriedade no banco de dados.
+1. Select uma propriedade de objeto de modelo de dados da lista suspensa **Salvar Valor**.
 
 ![Opções de conjunto de FDM](assets/fdm_set_options_new.png)
 
@@ -370,13 +370,13 @@ O Editor de regras fornece uma interface de usuário abrangente, mas simples, pa
 Para iniciar a interface do usuário do editor de regras:
 
 1. Abra um formulário adaptável no modo de criação.
-1. Selecione o objeto de formulário para o qual deseja gravar uma regra e, na Barra de Ferramentas do Componente, selecione ![edit-rules](assets/edit-rules.png). A interface do usuário do editor de regras é exibida.
+1. Select o objeto de formulário para o qual você deseja gravar uma regra e, na Barra de Ferramentas do Componente, selecione ![edit-rules](assets/edit-rules.png). A interface do usuário do editor de regras é exibida.
 
    ![criar-regras](assets/create-rules.png)
 
    Todas as regras existentes nos objetos de formulário selecionados são listadas nessa exibição. Para obter informações sobre como gerenciar regras existentes, consulte [Gerenciar regras](#manage-rules).
 
-1. Selecione **[!UICONTROL Criar]** para escrever uma nova regra. O editor visual da interface do usuário do editor de regras é aberto por padrão quando você inicia o editor de regras pela primeira vez.
+1. Select **[!UICONTROL Create]** para gravar uma nova regra. O editor visual da interface do usuário do editor de regras é aberto por padrão quando você inicia o editor de regras pela primeira vez.
 
    ![Interface do Editor de Regras](assets/rule-editor-ui.png)
 
@@ -453,7 +453,7 @@ Execute as seguintes etapas para escrever regras:
 
 1. Primeiro, escreva a regra para controlar a visibilidade do campo Salário do Cônjuge com base na opção que o usuário seleciona para o botão de opção Estado Civil.
 
-   Abra o formulário de solicitação de empréstimo no modo de criação. Selecione o componente **Estado civil** e selecione ![edit-rules](assets/edit-rules.png). Em seguida, selecione **[!UICONTROL Criar]** para iniciar o editor de regras.
+   Abra o formulário de solicitação de empréstimo no modo de criação. Select o componente **Estado civil** e selecione ![edit-rules](assets/edit-rules.png). Em seguida, selecione **[!UICONTROL Criar]** para iniciar o editor de regras.
 
    ![write-rules-visual-editor-1](assets/write-rules-visual-editor-1.png)
 
@@ -461,7 +461,7 @@ Execute as seguintes etapas para escrever regras:
 
    Embora não seja possível alterar ou modificar o objeto selecionado, você poderá usar o menu suspenso de regras, como mostrado abaixo, para selecionar outro tipo de regra. Se quiser criar uma regra em outro objeto, selecione Cancelar para sair do editor de regras e iniciá-lo novamente a partir do objeto de formulário desejado.
 
-1. Selecione o menu suspenso **[!UICONTROL Selecionar estado]** e selecione **[!UICONTROL é igual a]**. O campo **[!UICONTROL Inserir uma cadeia de caracteres]** é exibido.
+1. Menu suspenso Select **[!UICONTROL Select State]** e selecione **[!UICONTROL é igual a]**. O campo **[!UICONTROL Inserir uma cadeia de caracteres]** é exibido.
 
    ![write-rules-visual-editor-2](assets/write-rules-visual-editor-2.png)
 
@@ -475,7 +475,7 @@ Execute as seguintes etapas para escrever regras:
 
    Você definiu a condição como `When Marital Status is equal to Married`. Em seguida, defina a ação a ser executada se essa condição for True.
 
-1. Na instrução Then, selecione **[!UICONTROL Mostrar]** no menu suspenso **[!UICONTROL Selecionar Ação]**.
+1. Na instrução Then, selecione **[!UICONTROL Mostrar]** no menu suspenso **[!UICONTROL Ação do Select]**.
 
    ![write-rules-visual-editor-5](assets/write-rules-visual-editor-5.png)
 
@@ -487,7 +487,7 @@ Execute as seguintes etapas para escrever regras:
 
    ![write-rules-visual-editor-7](assets/write-rules-visual-editor-7.png)
 
-   Selecione **Concluído** para salvar a regra.
+   Select **Concluído** para salvar a regra.
 
 1. Repita as etapas de 1 a 5 para definir outra regra para ocultar o campo Salário do Cônjuge se o estado civil for Simples. A regra é exibida da seguinte maneira no editor de regras.
 
@@ -503,21 +503,21 @@ Execute as seguintes etapas para escrever regras:
 
    No modo de criação, selecione o campo **[!UICONTROL Qualificação para empréstimo]** e selecione ![edit-rules](assets/edit-rules.png). Em seguida, selecione **[!UICONTROL Criar]** para iniciar o editor de regras.
 
-1. Selecione a regra **[!UICONTROL Definir Valor de]** no menu suspenso de regras.
+1. Regra Select **[!UICONTROL Definir Valor de]** no menu suspenso de regras.
 
    ![write-rules-visual-editor-10](assets/write-rules-visual-editor-10.png)
 
-1. Selecione **[!UICONTROL Selecionar Opção]** e selecione **[!UICONTROL Expressão Matemática]**. Um campo para escrever expressão matemática é aberto.
+1. Select **[!UICONTROL Opção do Select]** e selecione **[!UICONTROL Expressão Matemática]**. Um campo para escrever expressão matemática é aberto.
 
    ![write-rules-visual-editor-11](assets/write-rules-visual-editor-11.png)
 
 1. No campo de expressão:
 
-   * Selecione ou arraste e solte da guia Objeto do Forms o campo **Salário** no primeiro campo **Soltar objeto ou selecione aqui**.
+   * Select ou arraste e solte da guia Objeto do Forms o campo **Salário** no primeiro campo **Soltar objeto ou selecione aqui**.
 
-   * Selecione **Plus** no campo **Selecionar Operador**.
+   * Select **Plus** do campo **Operador Select**.
 
-   * Selecione ou arraste e solte na guia Objeto do Forms o campo **Salário do Cônjuge** no outro objeto **Solte ou selecione aqui**.
+   * Select ou arraste e solte da guia Forms Object o campo **Salário do Cônjuge** no outro objeto **Solte ou selecione aqui**.
 
    ![write-rules-visual-editor-12](assets/write-rules-visual-editor-12.png)
 
@@ -525,31 +525,31 @@ Execute as seguintes etapas para escrever regras:
 
    ![write-rules-visual-editor-13](assets/write-rules-visual-editor-13.png)
 
-   No campo de expressão estendida, selecione **dividido por** no campo **Selecionar Operador** e **Número** no campo **Selecionar Opção**. Em seguida, especifique **2** no campo de número.
+   No campo de expressão estendida, selecione **dividido por** no campo **Operador do Select** e **Número** no campo **Opção do Select**. Em seguida, especifique **2** no campo de número.
 
    ![write-rules-visual-editor-14](assets/write-rules-visual-editor-14.png)
 
    >[!NOTE]
    >
-   >Você pode criar expressões complexas usando componentes, funções, expressões matemáticas e valores de propriedade no campo Selecionar opção.
+   >Você pode criar expressões complexas usando componentes, funções, expressões matemáticas e valores de propriedade no campo Opção do Select.
 
    Em seguida, crie uma condição, que quando retorna True, a expressão é executada.
 
-1. Selecione **Adicionar Condição** para adicionar uma instrução When.
+1. Select **Adicionar Condição** para adicionar uma instrução When.
 
    ![write-rules-visual-editor-15](assets/write-rules-visual-editor-15.png)
 
    Na instrução When:
 
-   * Selecione ou arraste e solte na guia Objeto do Forms o campo **Estado civil** no primeiro campo **Soltar objeto ou selecione aqui**.
+   * Select ou arraste e solte da guia Objeto do Forms o campo **Estado civil** no primeiro campo **Solte objeto ou selecione aqui**.
 
-   * Selecione i **s igual a** no campo **Selecionar Operador**.
+   * Select i **s igual a** do campo **Operador Select**.
 
-   * Selecione a string no outro objeto **Soltar ou selecione aqui** e especifique **Casado** no campo **Inserir uma string**.
+   * Cadeia de Caracteres do Select no outro objeto **Soltar ou selecionar aqui** e especificar **Casado** no campo **Inserir Cadeia de Caracteres**.
 
    A regra finalmente aparece da seguinte maneira no editor de regras.  ![write-rules-visual-editor-16](assets/write-rules-visual-editor-16.png)
 
-   Selecione **Concluído** para salvar a regra.
+   Select **Concluído** para salvar a regra.
 
 1. Repita as etapas 7 a 12 para definir outra regra para calcular a elegibilidade do empréstimo se o estado civil for Simples. A regra é exibida da seguinte maneira no editor de regras.
 
@@ -770,7 +770,7 @@ Você pode executar as seguintes ações nas regras:
 * **Reordenar**: qualquer nova regra criada é empilhada na parte inferior da lista de regras. As regras são executadas de cima para baixo. A regra na parte superior é executada primeiro, seguida por outras regras do mesmo tipo. Por exemplo, se você tiver regras When, Show, Enable e When na primeira, segunda, terceira e quarta posições a partir da parte superior, respectivamente, a regra When na parte superior será executada primeiro, seguida pela regra When na quarta posição. Em seguida, as regras Show e Enable serão executadas.
 Você pode alterar a ordem de uma regra tocando em ![sort-rules](assets/sort-rules.png) ou arrastando-a e soltando-a na ordem desejada na lista.
 
-* **Editar**: para editar uma regra, marque a caixa de seleção ao lado do título da regra. São exibidas opções adicionais para editar e excluir a regra. Selecione **Editar** para abrir a regra selecionada no editor de regras no modo visual ou de editor de códigos, dependendo do modo usado para criar a regra.
+* **Editar**: para editar uma regra, marque a caixa de seleção ao lado do título da regra. São exibidas opções adicionais para editar e excluir a regra. Select **Edite** para abrir a regra selecionada no editor de regras no modo visual ou de editor de códigos, dependendo do modo usado para criar a regra.
 
 * **Excluir**: para excluir uma regra, selecione a regra e selecione **Excluir**.
 
@@ -784,7 +784,7 @@ Você pode alterar a ordem de uma regra tocando em ![sort-rules](assets/sort-rul
 
 Para copiar e colar regras, faça o seguinte:
 
-1. Selecione o objeto de formulário do qual deseja copiar uma regra e, na barra de ferramentas do componente, selecione ![editar regra](assets/editrule.png). A interface do usuário do editor de regras é exibida com o objeto de formulário selecionado e as regras existentes são exibidas.
+1. Select o objeto de formulário do qual você deseja copiar uma regra e, na barra de ferramentas do componente, selecione ![editrule](assets/editrule.png). A interface do usuário do editor de regras é exibida com o objeto de formulário selecionado e as regras existentes são exibidas.
 
    ![copyrule](assets/copyrule.png)
 
@@ -794,13 +794,13 @@ Para copiar e colar regras, faça o seguinte:
 
    ![copyrule2](assets/copyrule2.png)
 
-1. Selecione outro objeto de formulário no qual você deseja colar a regra e selecione **Colar**. Além disso, você pode editar a regra para alterá-la.
+1. Select outro objeto de formulário no qual você deseja colar a regra e selecione **Colar**. Além disso, você pode editar a regra para alterá-la.
 
    >[!NOTE]
    >
    >Você só poderá colar uma regra em outro objeto de formulário se esse objeto der suporte ao evento da regra copiada. Por exemplo, um botão oferece suporte ao evento click. É possível colar uma regra com um evento de clique em um botão, mas não em uma caixa de seleção.
 
-1. Selecione **Concluído** para salvar a regra.
+1. Select **Concluído** para salvar a regra.
 
 ## Expressões aninhadas {#nestedexpressions}
 
@@ -810,7 +810,7 @@ Veja a seguir um exemplo de uma regra aninhada que exibe uma mensagem ao usuári
 
 ![complexexpression](assets/complexexpression.png)
 
-Também é possível arrastar e soltar condições em uma regra para editá-la. Selecione e passe o mouse sobre o identificador ( ![identificador](assets/handle.png)) antes de uma condição. Depois que o ponteiro se transformar no símbolo da mão, como mostrado abaixo, arraste e solte a condição em qualquer lugar dentro da regra. A estrutura da regra muda.
+Também é possível arrastar e soltar condições em uma regra para editá-la. Select e passe o mouse sobre o identificador ( ![handle](assets/handle.png)) antes de uma condição. Depois que o ponteiro se transformar no símbolo da mão, como mostrado abaixo, arraste e solte a condição em qualquer lugar dentro da regra. A estrutura da regra muda.
 
 ![arrastar e soltar](assets/drag-and-drop.png)
 
