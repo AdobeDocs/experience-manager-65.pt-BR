@@ -515,7 +515,7 @@ SocialEvent `topic` = com/adobe/cq/social/qna
 | POST | membro cria uma pergunta QnA |
 | ADICIONAR | membro cria uma resposta QnA |
 | ATUALIZAR | a pergunta ou resposta QnA do membro é editada |
-| SELECIONE | a resposta do membro está selecionada |
+| SELECT | a resposta do membro está selecionada |
 | DESMARCAR | a resposta do membro foi desmarcada |
 | EXCLUIR | A pergunta ou resposta QnA do membro é excluída |
 
@@ -595,25 +595,25 @@ Se o recurso não estiver funcionando como esperado, verifique se os dados foram
 
   * **Nome**: `badgingRules`
   * **Tipo**: `String`
-  * Selecionar **Multi**
-  * Selecionar **Adicionar**
+  * Select **Multi**
+  * Select **Adicionar**
   * Inserir `/libs/settings/community/badging/rules/forums-badging`
-  * Selecionar **+**
+  * Select **+**
   * Inserir `/libs/settings/community/badging/rules/comments-badging`
-  * Selecione **OK**
+  * Select **OK**
 
 * Adicione a propriedade scoringRules:
 
   * **Nome**: `scoringRules`
   * **Tipo**: `String`
-  * Selecionar **Multi**
-  * Selecionar **Adicionar**
+  * Select **Multi**
+  * Select **Adicionar**
   * Inserir `/libs/settings/community/scoring/rules/forums-scoring`
-  * Selecionar **+**
+  * Select **+**
   * Inserir `/libs/settings/community/scoring/rules/comments-scoring`
-  * Selecione **OK**
+  * Select **OK**
 
-* Selecione **Salvar tudo**.
+* Select **Salvar tudo**.
 
 ![testar-pontuação-medalha](assets/test-scoring-badging.png)
 
@@ -643,7 +643,7 @@ Por último,
 
   * Faça logoff e logon como um membro da comunidade diferente (por exemplo: aaron.mcdonald@mailinator.com/password).
 
-* Selecione o Fórum.
+* Select, o fórum.
 
 Isso deve dar ao membro da comunidade um selo de bronze visível com sua publicação no fórum, devido ao primeiro limite da regra de classificação em fóruns ser uma pontuação de 1.
 

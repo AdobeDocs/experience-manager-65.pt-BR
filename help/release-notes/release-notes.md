@@ -89,20 +89,20 @@ Os principais destaques do Service Pack 26 incluem o seguinte:
 
 * Os autores agora podem ver o botão Formatar (&quot;T&quot;) ativo no menu em linha do componente Texto. Depois que os autores aplicaram a formatação em negrito ou itálico, o ícone de botão ficou escuro contra um plano de fundo cinza escuro e perdeu a taxa de contraste mínima de 4.5:1 da WCAG 2.1 AA. O CSS atualizado clareia o ícone, o que restaura o contraste fornecido pelos service packs anteriores. (SITES-51864)
 
-* A guia Assets no Editor de páginas agora exibe uma cadeia de caracteres traduzida no menu suspenso Selecionar componentes depois de escolher Parágrafos na lista suspensa Imagens. Anteriormente, a sequência &quot;OTHER&quot; aparecia em inglês porque não existia isso nos recursos de localização. O dicionário atualizado fornece a tradução em todas as localidades. (SITES-24525)
+* A guia Assets no Editor de páginas agora exibe uma cadeia de caracteres traduzida no menu suspenso Componentes do Select depois que você escolhe Parágrafos no menu suspenso Imagens. Anteriormente, a sequência &quot;OTHER&quot; aparecia em inglês porque não existia isso nos recursos de localização. O dicionário atualizado fornece a tradução em todas as localidades. (SITES-24525)
 
 
 
 
 * O iframe do ContextHub no Editor de páginas agora tem um atributo de título descritivo. Anteriormente, o elemento `contexthub-ui-iframe` não tinha título, portanto, os usuários de leitores de tela não o identificavam quando o foco era movido para ele. O título agora aparece em todas as páginas e visualizações do Editor, incluindo Tela, Painel lateral e Visualização de layout. (SITES-24650)
-* O botão Filtros no painel Filtro do console Sites não adiciona rótulos visíveis acima dos campos Pesquisas salvas e Selecionar diretório de pesquisa. Uma auditoria relatou que os rótulos apareciam quando o foco saía do botão, quando uma tecla era pressionada ou quando o botão era clicado. Os testes não reproduziram o comportamento, portanto, nenhuma alteração foi necessária. (SITES-24706)
+* O botão Filtros no painel Filtro do console Sites não adiciona rótulos visíveis acima dos campos Pesquisas salvas e Diretório do Select Search. Uma auditoria relatou que os rótulos apareciam quando o foco saía do botão, quando uma tecla era pressionada ou quando o botão era clicado. Os testes não reproduziram o comportamento, portanto, nenhuma alteração foi necessária. (SITES-24706)
 * Os links na Navegação de aplicativo do console Sites agora estão mais visíveis. O texto do link atendia à taxa de contraste de 4.5:1, mas a espessura fina da fonte e o tamanho pequeno dificultavam a visualização dos links. Um peso da fonte maior e tamanho maior facilitam a leitura do texto para usuários com pouca visão. (SITES-24723)
 * Os leitores de tela não anunciam mais &quot;em branco&quot; antes do conteúdo da dica de ferramenta no modal Preferências do usuário. Anteriormente, o ícone de informações usava `role="tooltip"` com uma referência a `aria-labelledby`, portanto, o NVDA lia um rótulo vazio primeiro. O ícone agora usa `role="button"` e uma `aria-label` de &quot;informações&quot;, e a alteração se aplica aos componentes de formulário do Coral que compartilham o padrão. (SITES-24732)
 * O botão Excluir no modal Excluir agora atende ao requisito de contraste de 4.5:1 da WCAG 1.4.3. Anteriormente, o texto branco em um plano de fundo vermelho apresentava uma proporção de 3,9:1 depois que os autores selecionavam um item e clicavam em Excluir na barra de ferramentas de ação. A cor do botão mais escuro torna o rótulo legível para autores com pouca visão. (SITES-24772)
 * O cabeçalho Referências no painel Referências do console Sites agora usa um elemento de cabeçalho em vez de um `div`. Anteriormente, os leitores de tela não anunciavam o texto como um cabeçalho, portanto, os usuários não conseguiam navegar pelos cabeçalhos. O cabeçalho também aparece na parte superior da visualização inicial de Referências. (SITES-24967)
 * O indicador de foco para botões de acordeão no painel Filtro do console Sites agora atende ao requisito de contraste de 3:1 da WCAG 1.4.11. Anteriormente, o indicador azul mostrava uma proporção de 2.3:1 em relação ao plano de fundo, o que dificultava a localização do botão Acordeão Tags para os usuários de teclado. A cor atualizada oferece aos usuários do teclado uma indicação de foco clara. (SITES-24986)
 * O indicador de foco para botões de opção no painel de filtro do console Sites agora atende ao requisito de contraste de 3:1 da WCAG 1.4.11. Anteriormente, o indicador de azul claro mostrava uma relação de 1,7:1 em relação ao plano de fundo. Os usuários de teclado agora podem rastrear sua posição na opção Data de modificação. (SITES-24987)
-* O botão Selecionar ao lado dos campos Caminho e Tags no painel lateral do Editor de páginas não usa mais um ícone de caixa de seleção. Anteriormente, o ícone sugeria uma alternância, mas a ativação do botão abria uma modal que contém o Diretório da árvore. O botão Selecionar agora comunica sua função corretamente e o mesmo se aplica aos modais Imagem e Teaser. (SITES-25210)
+* O botão Select ao lado dos campos Caminho e Tags no painel lateral do Editor de páginas não usa mais um ícone de caixa de seleção. Anteriormente, o ícone sugeria uma alternância, mas a ativação do botão abria uma modal que contém o Diretório da árvore. O botão Select agora comunica sua função corretamente, e o mesmo se aplica aos modais Imagem e Teaser. (SITES-25210)
 * Os leitores de tela agora ignoram as imagens em miniatura de ativos no painel lateral do Editor de páginas. Anteriormente, cada imagem trazia um texto alternativo que duplicava o nome do ativo visível, de modo que os usuários ouviam o mesmo texto duas vezes. Um atributo `alt` vazio marca a imagem como decorativa e mantém o nome no título do cartão. (SITES-25213)
 * Os leitores de tela reconhecem a lista Componentes do painel lateral como uma lista. Uma auditoria relatou os itens como elementos não relacionados, mas o teste confirmou que a marcação usa um elemento de lista e itens de lista. Nenhuma alteração de código foi necessária. (SITES-25214)
 * Os ícones de informações dos componentes no painel lateral do Editor de páginas são maiores e mais fáceis de ver. Antes, os ícones usavam um tamanho extrapequeno de cerca de 12 pixels, algo que os usuários com pouca visão tinham dificuldade em ver. Os ícones agora usam o tamanho médio.(SITES-25217)
@@ -211,7 +211,7 @@ Aprimoramento: a visualização de Visualização no Administrador headless agor
 #### Lançamentos{#sites-launches-6526}
 
 * As entradas de linha do tempo para inicializações promovidas agora são exibidas no idioma do usuário. Anteriormente, as sequências &quot;Versão criada de&quot; e &quot;antes de promover o lançamento&quot; permaneciam em inglês depois que os autores promoviam um lançamento e abriam a Linha do tempo do site no Sites. Os recursos atualizados fornecem as traduções em todas as localidades. (SITES-13389)
-* O espaço reservado Selecionar caminho do Launch Source no painel Filtro de inicializações é exibido por completo. Anteriormente, o texto era cortado em interfaces localizadas, como francês, italiano e português, porque não se encaixava no campo. O layout atualizado mostra o espaço reservado completo. (SITES-42792)
+* O espaço reservado Caminho do Select do Launch Source no painel de filtro Inicializações é exibido completamente. Anteriormente, o texto era cortado em interfaces localizadas, como francês, italiano e português, porque não se encaixava no campo. O layout atualizado mostra o espaço reservado completo. (SITES-42792)
 * A coluna Data de ativação em Ferramentas > Sites > Inicializações não mostra mais AM ou PM nos locais alemão, francês, espanhol, italiano, português do Brasil e chinês tradicional. Anteriormente, a coluna usava um formato de 12 horas que não correspondia a essas localidades. A coluna agora exibe o formato de 24 horas. (SITES-43178)
 
 
@@ -253,7 +253,7 @@ Aprimoramento: a visualização de Visualização no Administrador headless agor
 * Os links de Ajuda dos Componentes principais no Editor de modelo agora abrem páginas de documentação localizadas. Anteriormente, selecionar Ajuda na caixa de diálogo de configuração do componente abria a página em inglês, independentemente do idioma da interface. Os URLs atualizados agora direcionam os usuários para a página de sua localidade. (SITES-15058)
 * As dicas de ferramentas de informações na caixa de diálogo Fragmento do conteúdo agora são exibidas no idioma do usuário. Anteriormente, o texto da dica de ferramenta para os modos Elemento de texto único e Vários elementos e para o caminho do Fragmento de conteúdo permanecia em inglês. Um dicionário atualizado fornece traduções para todas as localidades. (SITES-17333)
 * Mensagens de erro no editor de política de componentes do Editor de modelos agora aparecem no idioma do usuário. Anteriormente, as mensagens &quot;O recurso {} não era modificável&quot; e &quot;Não é possível criar nó em&quot; permaneciam em inglês quando os autores editavam uma política de componente ou criavam uma nova. Os recursos atualizados fornecem traduções para todas as localidades compatíveis. (SITES-17475)
-* A guia Assets no Editor de páginas agora exibe uma cadeia de caracteres traduzida no menu suspenso Selecionar componentes depois de escolher Parágrafos na lista suspensa Imagens. Anteriormente, a sequência &quot;OTHER&quot; aparecia em inglês porque não existia isso nos recursos de localização. O dicionário atualizado fornece a tradução em todas as localidades. (SITES-21481)
+* A guia Assets no Editor de páginas agora exibe uma cadeia de caracteres traduzida no menu suspenso Componentes do Select depois que você escolhe Parágrafos no menu suspenso Imagens. Anteriormente, a sequência &quot;OTHER&quot; aparecia em inglês porque não existia isso nos recursos de localização. O dicionário atualizado fornece a tradução em todas as localidades. (SITES-21481)
 * As dicas de ferramentas Informações na caixa de diálogo Configurar componente do Editor de páginas não mostram mais uma quebra de linha extra. Anteriormente, as dicas de ferramentas para componentes, como o Visualizador do PDF e a Barra de progresso, estavam dispersas em várias localidades. Agora as dicas de ferramentas são quebradas corretamente e a hifenização de palavras funciona conforme esperado. (SITES-38567)
 * A dica de ferramenta &quot;para sair do editor de texto, pressione a tecla Esc&quot; agora aparece no idioma do usuário na caixa de diálogo de configuração do componente de Texto. Anteriormente, a cadeia de caracteres era exibida em inglês porque não era exibida nos recursos de localização. A dica de ferramenta agora é traduzida em todas as localidades. (SITES-43186)
 * O rótulo ESTRUTURA no Editor de modelo agora aparece no idioma do usuário. Anteriormente, o rótulo permanecia em inglês quando os autores abriam um modelo de formulário adaptável, pois a sequência de caracteres estava ausente nos recursos de localização. O rótulo agora é traduzido em todas as localidades. (SITES-43599)
@@ -385,7 +385,7 @@ Melhoria: a integração do Adobe Analytics com o Adobe Experience Manager Launc
 
 #### Platform{#foundation-platform-6526}
 
-* O link Ajuda no rodapé da página de logon do AEM agora abre uma página de trabalho. Anteriormente, o link apontava para um URL marketing.adobe.com que não existe mais. A configuração do rodapé agora usa a URL da [documentação do Adobe Experience Manager](https://experienceleague.adobe.com/pt-br/docs/experience-manager). (NPR-44388)
+* O link Ajuda no rodapé da página de logon do AEM agora abre uma página de trabalho. Anteriormente, o link apontava para um URL marketing.adobe.com que não existe mais. A configuração do rodapé agora usa a URL da [documentação do Adobe Experience Manager](https://experienceleague.adobe.com/en/docs/experience-manager). (NPR-44388)
 * Aprimoramento: uma solicitação do cliente solicitou a API Graph do Microsoft como alternativa ao SMTP quando o AEM envia email. O tíquete foi resolvido como uma duplicata, pois outro tíquete já implementa o fluxo da API gráfica. O SMTP com OAuth 2.0 permanece disponível para clientes que precisam sair da autenticação básica SMTP. (GRANITE-57478)
 
 * As cadeias de caracteres na caixa de diálogo Permissões Efetivas agora estão alinhadas corretamente no Navegador **Ferramentas** > **Geral** > **Configuração**. Anteriormente, uma string era exibida fora de linha depois de selecionar uma pasta, clicar em Propriedades e em Permissões efetivas. As regras de layout atualizadas restauram o alinhamento. (CQ-4359166)
@@ -393,7 +393,7 @@ Melhoria: a integração do Adobe Analytics com o Adobe Experience Manager Launc
 
 #### Projetos {#foundation-projects-6526}
 
-A string &quot;Selecionar diretório raiz&quot; na caixa de diálogo Selecionar dicionário i18n agora é exibida por completo. Anteriormente, o texto era cortado em várias interfaces localizadas depois que você criava um projeto de tradução e adicionava um dicionário i18n. O pacote `cq-projects-translation-content` atualizado fornece à cadeia de caracteres espaço suficiente. (CQ-4355405)
+A string &quot;Diretório raiz da Select&quot; na caixa de diálogo Dicionário Select i18n agora é exibida na íntegra. Anteriormente, o texto era cortado em várias interfaces localizadas depois que você criava um projeto de tradução e adicionava um dicionário i18n. O pacote `cq-projects-translation-content` atualizado fornece à cadeia de caracteres espaço suficiente. (CQ-4355405)
 
 <!--
 #### Security{#foundation-security-6526}
@@ -442,7 +442,7 @@ Melhoria: o Editor de páginas da interface para toque agora renderiza a Árvore
 
 1. Abra o Gerenciador de Pacotes e selecione **[!UICONTROL Carregar Pacote]** para carregar o pacote. Para obter mais informações, consulte [Gerenciador de pacotes](/help/sites-administering/package-manager.md).
 
-1. Selecione o pacote e depois selecione **[!UICONTROL Instalar]**.
+1. Select o pacote e selecione **[!UICONTROL Instalar]**.
 
 1. Para atualizar o conector S3, pare a instância após a instalação do Service Pack, substitua o conector existente por um novo arquivo binário fornecido na pasta de instalação e reinicie a instância. Consulte [Repositório de Dados do Amazon S3](/help/sites-deploying/data-store-config.md#upgrading-to-a-new-version-of-the-s-connector).
 
@@ -618,7 +618,7 @@ Para garantir a operação correta, você deve adicionar as seguintes propriedad
 
   Depois de atualizar de um pacote de serviços anterior para o Experience Manager 6.5.26.0, a ordenação de versão do pacote de CRXDE Lite pode impedir a Experience Manager de selecionar o pacote desejado. Para corrigir a solicitação de versão, instale o Service Pack 26 e baixe e instale o hotfix [`CRXDE Lite hotfix GRANITE-76725`](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fadobe%2Fpackages%2Fcq660%2Fhotfixes%2Fgranite-76725%2Fcq-6.5.26-hotfix-GRANITE-76725-1.0.zip) da Distribuição de Software. A correção é uma atualização somente de versão. Ele não contém alterações funcionais ou de código. (GRANITE-76725)
 
-* A visualização dos fragmentos de conteúdo falha devido à proteção do DoS para uma grande árvore de fragmentos. Consulte o artigo [KB sobre as opções de configuração padrão do GraphQL Query Executor](https://experienceleague.adobe.com/pt-br/docs/experience-cloud-kcs/kbarticles/ka-23945) (SITES-17934)
+* A visualização dos fragmentos de conteúdo falha devido à proteção do DoS para uma grande árvore de fragmentos. Consulte o artigo [KB sobre as opções de configuração padrão do GraphQL Query Executor](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-23945) (SITES-17934)
 
 ### Problemas conhecidos do AEM Forms {#known-issues-aem-forms-6526}
 
@@ -690,13 +690,13 @@ Os arquivos zip a seguir contêm os documentos de texto que listam os pacotes OS
 Esses sites estão disponíveis somente para clientes do. Se você for cliente e precisar de acesso, entre em contato com o seu gerente de conta da Adobe.
 
 * [Download do produto em licensing.adobe.com](https://licensing.adobe.com/)
-* [Fale com o suporte ao cliente da Adobe](https://experienceleague.adobe.com/pt-br/docs/support-resources/adobe-support-tools-guide/adobe-customer-support-experience#).
+* [Fale com o suporte ao cliente da Adobe](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-customer-support-experience#).
 
 >[!MORELIKETHIS]
 >
 >* [[!DNL Experience Manager] página do produto](https://business.adobe.com/br/products/experience-manager/adobe-experience-manager.html)
->* [[!DNL Experience Manager] Documentação do 6.5](https://experienceleague.adobe.com/pt-br/docs/experience-manager-65)
->* [Inscreva-se para obter atualizações de produto prioritárias da Adobe](https://www.adobe.com/br/subscription/priority-product-update.html)
+>* [[!DNL Experience Manager] Documentação do 6.5](https://experienceleague.adobe.com/en/docs/experience-manager-65)
+>* [Inscreva-se para obter atualizações de produto prioritárias da Adobe](https://www.adobe.com/subscription/priority-product-update.html)
 
 
 

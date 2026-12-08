@@ -71,7 +71,7 @@ Ao usar o filtro de caminho de ativo, é possível limitar os resultados da pesq
 
 ### Modificação de ativos {#asset-modification}
 
-Selecione uma das seguintes opções para pesquisar todos os ativos modificados em um período específico.
+Select uma das seguintes opções para pesquisar todos os ativos modificados em um período específico.
 
 | **Opção** | **Descrição** |
 |---|---|

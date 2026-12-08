@@ -142,5 +142,5 @@ Deficientes Visuais:** permite que usuários com deficiências visuais leiam o d
 É possível excluir uma configuração de segurança se ela não for mais necessária. No entanto, as configurações de segurança pré-definidas não podem ser excluídas.
 
 1. No console de administração, clique em **[!UICONTROL Serviços > PDF Generator > Configurações de Segurança]**.
-1. Marque a caixa de seleção ao lado da configuração a ser excluída. Você pode selecionar várias configurações.
+1. Select: a caixa de seleção ao lado da configuração a ser excluída. Você pode selecionar várias configurações.
 1. Clique em **[!UICONTROL Excluir]** e na página **[!UICONTROL Excluir confirmação]**, clique novamente em **[!UICONTROL Excluir]**.
