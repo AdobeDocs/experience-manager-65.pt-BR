@@ -23,10 +23,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 1880cdd6fa659c17e8efb3854b9b9441ff22c2b2
+source-git-commit: 7b45d6cdf417d693fd0b9ae095129d115550166a
 workflow-type: tm+mt
-source-wordcount: '3374'
-ht-degree: 5%
+source-wordcount: '3308'
+ht-degree: 3%
 ---
 # Principais recursos e aprimoramentos cumulativos
 
@@ -57,7 +57,7 @@ Consulte também [Notas de versão mais recentes do Service Pack do Adobe Experi
 
   * Red Hat® Enterprise Linux® 9 (Kernel 4.x, 64 bits)
 
-* [Componente de anexo de arquivo protegido](https://experienceleague.adobe.com/pt-br/docs/experience-manager-core-components/using/adaptive-forms/adaptive-forms-components/file-attachment): como medida de segurança, o componente agora impede o envio de arquivos com extensões modificadas que tentam ignorar as verificações de tipo de arquivo permitidas. Esses arquivos são bloqueados durante o envio para garantir que somente tipos de arquivos válidos sejam aceitos.
+* [Componente de anexo de arquivo seguro](https://experienceleague.adobe.com/pt-br/docs/experience-manager-core-components/using/adaptive-forms/adaptive-forms-components/file-attachment): como medida de segurança, o componente agora impede o envio de arquivos com extensões modificadas que tentam ignorar as verificações de tipo de arquivo permitidas. Esses arquivos são bloqueados durante o envio para garantir que somente tipos de arquivos válidos sejam aceitos.
 
 ## AEM 6.5, Service Pack 22 — 21 de novembro de 2024
 
@@ -77,22 +77,22 @@ A guia IPTC agora oferece suporte aos campos de texto [!UICONTROL Texto Alt] e [
 
 * [API de índice para acessibilidade do PDF](/help/forms/using/aem-document-services-programmatically.md#auto-tag-pdf-documents-auto-tag-api) - O AEM Forms no OSGi agora oferece suporte à nova API de marca de índice para aprimorar o PDF para padrões de acessibilidade. Ele torna os PDFs mais acessíveis para usuários com tecnologia assistiva.
 
-* [Resolução XDP de fragmento](/help/forms/using/assembler-service.md#resolve-references-on-crx-repository-resolve-references-on-crx-repository) - O AEM Forms no OSGi agora resolve XDPs de fragmento referenciados em XDPs primários e armazenados no Repositório CRX do AEM.
+* [Resolução XDP de fragmento](/help/forms/using/assembler-service.md#resolve-references-on-crx-repository-resolve-references-on-crx-repository)—O AEM Forms no OSGi agora resolve XDPs de fragmento referenciados em XDPs primários e armazenados no repositório do Adobe CRX.
 
-* [Aprimoramentos de conformidade com o PDF/A](/help/forms/developing/pdf-a-documents.md#converting-documents-to-pdfa-documents-converting-documents-to-pdf-a-documents) - Agora os usuários podem converter PDFs para formatos PDF/A (1a, 2a, 3a) para fins de arquivamento, garantindo a acessibilidade e verificando a conformidade com esses padrões.
+* [Aprimoramentos de conformidade com o PDF/A](/help/forms/developing/pdf-a-documents.md#converting-documents-to-pdfa-documents-converting-documents-to-pdf-a-documents)—Agora os usuários podem converter PDFs para formatos PDF/A (1a, 2a, 3a) para fins de arquivamento, ao mesmo tempo em que garantem a acessibilidade e verificam a conformidade com esses padrões.
 
 * **Suporte para dimensionamento automático de fontes para documentos estáticos do PDF** - AEM Forms Designer, OutputService e FormsService agora oferecem suporte para dimensionamento automático de fontes para PDFs estáticos. Se o usuário definir o tamanho da fonte 0 para campos de texto, numérico, de senha ou de data e hora, o tamanho da fonte será ajustado automaticamente nesses campos sem alterar o tamanho geral do campo. Para usar o recurso, os usuários passam um sinalizador no XCI personalizado: `<behaviorOverride>patch-LC-3921991:1</behaviorOverride>`.
 
 #### Novos recursos do Beta no AEM Forms {#beta-aem-forms-sp22}
 
-O recurso beta oferece uma oportunidade única para obter acesso exclusivo a inovações de última geração e ajudar a moldar seu desenvolvimento. Interessado em ativar um recurso beta para seus ambientes? Envie um email de seu endereço oficial para aem-forms-ea@adobe.com com a lista de recursos nos quais você está interessado.
+O recurso beta oferece uma oportunidade de acessar novas inovações e ajudar a moldar seu desenvolvimento. Interessado em ativar um recurso beta para seus ambientes? Envie um email de seu endereço oficial para aem-forms-ea@adobe.com com a lista de recursos nos quais você está interessado.
 
 * [hCaptcha](/help/forms/using/integrate-adaptive-forms-hcaptcha.md) e [serviços CAPTCHA de Cupons de Turnstile](/help/forms/using/integrate-adaptive-forms-turnstile.md): o AEM Forms oferece suporte aos seguintes serviços Captcha:
-  * O Captcha protege os formulários contra bots, spam e abuso automatizado, desafiando os usuários com um widget de caixa de seleção. Ele garante que apenas os usuários humanos prossigam, melhorando a segurança das transações on-line.
-  * O Cloudflare Turnstile oferece uma medida de segurança que visa proteger formulários contra bots automatizados, ataques mal-intencionados, spams e tráfego automatizado indesejado. Ele apresenta uma caixa de seleção no envio do formulário para verificar se ele é humano, antes de permitir que ele envie o formulário.
+  * O Captcha protege os formulários contra bots, spam e abuso automatizado, desafiando os usuários com um widget de caixa de seleção. Ele garante que apenas os usuários prossigam, melhorando a segurança das transações on-line.
+  * O Cloudflare Turnstile oferece uma medida de segurança que visa proteger formulários contra bots automatizados, ataques mal-intencionados, spam e tráfego automatizado indesejado. Ele apresenta uma caixa de seleção no envio do formulário para verificar se o usuário é uma pessoa, antes de permitir que ele envie o formulário.
 
 * Versão do formulário adaptável:
-  * [Criar várias versões de um Formulário adaptável](/help/forms/using/add-versioning-reviews-comments.md) - Agora os usuários podem gerenciar facilmente variações de formulários existentes. Esse processo simplifica o controle de versões e facilita a comparação para a otimização de formulários, tudo em um único fluxo de trabalho simplificado.
+  * [Criar várias versões de um Formulário Adaptável](/help/forms/using/add-versioning-reviews-comments.md) — Agora os usuários podem gerenciar facilmente variações de formulários existentes. Esse processo simplifica o controle de versões e facilita a comparação para a otimização de formulários, tudo em um único fluxo de trabalho simplificado.
   * [Comparar Forms Adaptável](/help/forms/using/compare-forms-core-components.md): agora os usuários podem facilmente comparar dois formulários para identificar diferenças. Ele facilita a colaboração perfeita, permitindo que os membros da equipe comparem revisões e discutam alterações com eficiência.
 
 ## AEM 6.5, Service Pack 21 — 6 de junho de 2024
@@ -106,7 +106,7 @@ A guia IPTC agora oferece suporte aos campos de texto [!UICONTROL Texto Alt] e [
 #### Acessibilidade
 
 * Se o status de processamento de um ativo for Falha ou Metadados falharam, as legendas e a interface de rastreamento de áudio agora funcionam adequadamente. (Assets-37281)
-* Ao salvar um metadado de ativo e tentar editá-lo, o nome do idioma agora é exibido. (Assets-37281)
+* Ao salvar os metadados de ativos e tentar editá-los, o nome do idioma agora é exibido. (Assets-37281)
 
 ### [!DNL Forms]
 
@@ -119,7 +119,7 @@ A guia IPTC agora oferece suporte aos campos de texto [!UICONTROL Texto Alt] e [
 * **Suporte a PNG de 16 bits**: o serviço ImageToPdf da PDF Generator agora oferece suporte à conversão de PNGs com intensidade de cor de 16 bits.
 * **Aplicar artefatos a blocos de texto individuais em XDPs**: o Forms Designer agora permite que os usuários definam configurações em blocos de texto individuais em arquivos XDP. Essa capacidade permite controlar os elementos que são tratados como artefatos nos PDFs resultantes. Esses elementos, como cabeçalhos e rodapés, são acessíveis para as tecnologias assistivas. Os principais recursos incluem marcar blocos de texto como artefatos e incorporar essas configurações nos metadados XDP. O serviço de saída do Forms aplica essas configurações durante a geração do PDF, garantindo a marcação adequada do PDF/UA.
 * **O AEM Forms Designer é certificado com o `GB18030:2022` padrão**: com a certificação `GB18030:2022`, agora o Forms Designer oferece suporte ao conjunto de caracteres Unicode chinês que permite inserir caracteres chineses em todos os campos editáveis e caixas de diálogo.
-* [O suporte para WebToPDF route no JEE Server](/help/forms/using/admin-help/configure-service-settings.md#generate-pdf-service-settings-generate-pdf-service-settings) usando o serviço PDF Generator agora oferece suporte para WebToPDF route para conversão de arquivos HTML em documentos PDF em JEE. Esse suporte complementa as rotas Webkit e WebCapture (somente Windows) existentes. Embora a rota WebToPDF já esteja disponível no OSGi e seja estendida para JEE. Agora, nas plataformas JEE e OSGi, o serviço PDF Generator é compatível com as seguintes rotas em diferentes sistemas operacionais:
+* [O suporte para WebToPDF route no JEE Server](/help/forms/using/admin-help/configure-service-settings.md#generate-pdf-service-settings-generate-pdf-service-settings) usando o serviço PDF Generator agora oferece suporte para WebToPDF route para conversão de arquivos HTML em documentos PDF em JEE. Esse suporte complementa as rotas Webkit e WebCapture (somente Windows) existentes. A rota WebToPDF já está disponível no OSGi e foi estendida para o JEE. Agora, nas plataformas JEE e OSGi, o serviço PDF Generator é compatível com as seguintes rotas em diferentes sistemas operacionais:
   * **Windows**: Webkit, WebCapture, WebToPDF
   * **Linux®**: Webkit, WebToPDF
 
@@ -133,12 +133,12 @@ A guia IPTC agora oferece suporte aos campos de texto [!UICONTROL Texto Alt] e [
 
 ### [!DNL Forms]
 
-* **Relatório de transações no AEM Forms em JEE**: o recurso de relatório de transações foi introduzido para o AEM Forms em JEE. Ele permite o registro abrangente de transações de documentos, como Conversões, Representações e Envios. Esse aprimoramento aumenta a eficiência e facilita uma melhor manutenção de registros. O recurso está desativado por padrão. Você pode ativá-lo na interface do usuário do administrador.
+* **Relatório de transações no AEM Forms em JEE**: o recurso de relatório de transações foi introduzido para o AEM Forms em JEE. Ele permite o registro abrangente de transações de documentos, como Conversões, Representações e Envios. Esse aprimoramento aumenta a eficiência e facilita uma melhor manutenção de registros. O sistema desativa o recurso por padrão. Você pode ativá-lo na interface do usuário do administrador.
 * **Segurança aprimorada com suporte para ECDSA**: a AEM Forms agora oferece suporte robusto para o ECDSA (Elliptic Curve Digital Signature Algorithm) nas pilhas JEE e OSGi. Os usuários agora podem Assinar, Certificar e Verificar documentos do PDF com segurança avançada. Os algoritmos de curva EC compatíveis incluem:
   * Curva elíptica ECDSA P256 com algoritmo de resumo SHA256
   * Curva elíptica ECDSA P384 com algoritmo de compilação SHA384
   * Curva elíptica ECDSA P512 com algoritmo de compilação SHA512
-* **Compatibilidade perfeita com o Windows 11 para Forms Designer**: o AEM Forms Designer agora oferece suporte ao Windows 11, garantindo instalação e operação ininterruptas. Os usuários podem atualizar com confiança para o Windows 11 sem o incômodo de reinstalar o Forms Designer ou se preocupar com problemas de compatibilidade, garantindo um fluxo de trabalho ininterrupto.
+* **Compatibilidade perfeita com o Windows 11 para Forms Designer**: o AEM Forms Designer agora oferece suporte ao Windows 11, garantindo instalação e operação ininterruptas. Os usuários podem atualizar para o Windows 11 sem reinstalar o Forms Designer ou solucionar problemas de compatibilidade, garantindo um fluxo de trabalho ininterrupto.
 * **Acessibilidade aprimorada com a função personalizada &quot;Legenda&quot; no AEM Forms Designer**: o AEM Forms Designer agora inclui uma função personalizada de acessibilidade chamada &quot;Legenda&quot;, permitindo que os usuários criem XDPs com elementos personalizados de legenda. Esse recurso melhora a acessibilidade ao permitir que os usuários integrem legendas personalizadas em seus designs de documento para que possam melhorar a inclusão e a experiência do usuário.
 
 ## AEM 6.5, Service Pack 19 — 7 de dezembro de 2023
@@ -157,13 +157,13 @@ A guia IPTC agora oferece suporte aos campos de texto [!UICONTROL Texto Alt] e [
 
   * **[Componente de guias verticais](https://experienceleague.adobe.com/pt-br/docs/experience-manager-core-components/using/adaptive-forms/adaptive-forms-components/vertical-tabs)**: o Forms adaptável baseado em Componentes principais agora pode organizar o conteúdo do formulário em uma lista vertical de guias, fornecendo um layout estruturado e navegável. Guias verticais em um formulário melhoram a experiência do usuário simplificando a navegação e organizando o conteúdo. Eles são especialmente úteis quando o formulário contém várias seções ou informações complexas.
 
-* **[Versão de 64 bits do AEM Forms Designer](/help/forms/using/installing-configuring-designer.md)**: a versão de 64 bits do AEM Forms Designer oferece desempenho aprimorado, escalabilidade e gerenciamento de memória para potencializar sua experiência em criação de formulários. Com a arquitetura de 64 bits, você pode executar projetos ainda maiores e mais complexos com facilidade, garantindo fluxos de trabalho de design ininterruptos e eficiência otimizada. Aumente os recursos de design de formulários e abrace o futuro do AEM Forms Designer com esta versão de última geração.
+* **[Versão de 64 bits do AEM Forms Designer](/help/forms/using/installing-configuring-designer.md)**: a versão de 64 bits do AEM Forms Designer oferece desempenho, escalabilidade e gerenciamento de memória aprimorados para a criação de formulários. A arquitetura de 64 bits suporta o processamento de projetos maiores e mais complexos, garantindo fluxos de trabalho de design eficientes. Use os recursos mais recentes do AEM Forms Designer com esta versão.
 
-* **[Conecte um Forms adaptável com a Lista do Microsoft® SharePoint](/help/forms/using/configuring-submit-actions.md#submit-to-microsoft&reg;-sharepoint-list)**: o AEM Forms fornece uma integração pronta para uso para enviar dados de formulários diretamente para a Lista do SharePoint, permitindo que você use os recursos de Listas do SharePoint. Você pode configurar a Lista de SharePoint Microsoft® como uma fonte de dados para um Modelo de dados de formulário e usar a ação de envio Enviar usando Modelo de dados de formulário para conectar um Formulário adaptável à Lista de SharePoint.
+* **[Conectar um formulário adaptável com a Lista do Microsoft® SharePoint](/help/forms/using/configuring-submit-actions.md#submit-to-microsoft&reg;-sharepoint-list)**: a AEM Forms fornece uma integração pronta para uso para enviar dados de formulários diretamente para a Lista do SharePoint, permitindo que você use os recursos de Listas do SharePoint. Você pode configurar a Lista de SharePoint Microsoft® como uma fonte de dados para um Modelo de dados de formulário e usar a ação de envio Enviar usando Modelo de dados de formulário para conectar um Formulário adaptável à Lista de SharePoint.
 
-* **[Suporte para configurar as propriedades do Documento de Registro para os Fragmentos do Formulário Adaptável](/help/forms/using/generate-document-of-record-for-non-xfa-based-adaptive-forms.md)**: agora é possível personalizar facilmente os fragmentos do Formulário Adaptável e seus campos no editor de Formulário Adaptável.
+* **[Suporte para configurar as propriedades do Documento de Registro para os Fragmentos do Formulário Adaptável](/help/forms/using/generate-document-of-record-for-non-xfa-based-adaptive-forms.md)**: agora você pode personalizar os fragmentos do Formulário Adaptável e seus campos no editor de Formulário Adaptável.
 
-* **XMLFM de 64 bits**: a iteração de 64 bits do XMLFM apresenta desempenho aprimorado, escalabilidade e gerenciamento refinado de memória. É o primeiro serviço nativo de 64 bits implantado no lado do servidor. Ao utilizar sua capacidade inerente de acessar recursos de memória maiores em comparação ao seu equivalente de 32 bits, o XMLFM de 64 bits capacita o manuseio ininterrupto de cargas de trabalho de renderização maiores. Esse marco não só representa um salto no desempenho, como também introduz aprimoramentos importantes na estrutura de serviço nativa no AEM Forms Server. Essa atualização possibilita que o AEM Forms Server suporte qualquer serviço nativo de 64 bits com facilidade.
+* **XMLFM de 64 bits**: a iteração de 64 bits do XMLFM apresenta desempenho aprimorado, escalabilidade e gerenciamento refinado de memória. É o primeiro serviço nativo de 64 bits implantado no lado do servidor. Ao acessar recursos de memória maiores em comparação ao seu equivalente de 32 bits, o XMLFM de 64 bits suporta cargas de trabalho de renderização maiores. Essa atualização oferece melhor desempenho e apresenta os principais aprimoramentos da estrutura de serviço nativa no AEM Forms Server. Essa atualização possibilita que o AEM Forms Server suporte qualquer serviço nativo de 64 bits com facilidade.
 
 ## AEM 6.5, Service Pack 18 — 24 de agosto de 2023
 
@@ -171,7 +171,7 @@ A guia IPTC agora oferece suporte aos campos de texto [!UICONTROL Texto Alt] e [
 * Assets - Nos resultados da Pesquisa, agora é possível navegar até o local da pasta que contém um ativo para permitir que você execute várias tarefas de gerenciamento de ativos.
 * O Seletor de polaris de sites em fragmentos de conteúdo melhorou o desempenho.
 * Ativação do usuário do Editor de páginas do Sites/Componente de imagem para fazer referência a ativos do Assets Cloud Service remoto.
-* Para encontrar um projeto na exibição em Lista rapidamente, onde você pode ter muitos projetos em seu sistema, o Adobe agora é compatível com a classificação do lado do servidor. Os nós de projeto são classificados no backend com base na coluna selecionada pelo usuário antes de renderizá-los na interface.
+* Para encontrar um projeto na exibição de Lista rapidamente, onde você tem muitos projetos no sistema, o Adobe agora é compatível com a classificação do lado do servidor. O back-end classifica os nós do projeto pela coluna selecionada pelo usuário antes da renderização na interface do usuário.
 * O AEM 6.5.18.0 oferece suporte ao MongoDB 5.0 para 6.0.
 
 ### [!DNL Forms]
@@ -185,7 +185,7 @@ A guia IPTC agora oferece suporte aos campos de texto [!UICONTROL Texto Alt] e [
   * **Transparência aprimorada usando a Trilha de auditoria para documentos do Adobe Sign** - Use o recurso de Trilha de auditoria para obter insights detalhados sobre o ciclo de vida dos documentos do Adobe Sign. Com a Trilha de auditoria, agora é possível manter um registro abrangente de todas as ações e interações relacionadas aos documentos. Essas ações e interações incluem quem visualizou, editou ou assinou o documento, juntamente com carimbos de data e hora para cada evento. Esse aprimoramento é fundamental para manter a conformidade, resolver disputas e garantir a integridade de seus contratos digitais.
 
 
-  * **As funções dos destinatários do Contrato foram estendidas além apenas do Signatário** - o Adobe Acrobat Sign permite que você expanda as funções dos destinatários do Contrato além apenas do Signatário, para melhor corresponder aos requisitos de fluxo de trabalho. Quando habilitado, cada recipient em um Contrato tem sua função configurável individualmente, sendo que Signatário é o padrão.
+  * **As funções dos destinatários do Contrato foram expandidas além do Signatário** - o Adobe Acrobat Sign permite que você expanda as funções dos destinatários do Contrato além apenas do Signatário, para melhor corresponder aos requisitos de fluxo de trabalho. Quando habilitado, cada recipient em um Contrato tem sua função configurável individualmente, sendo que Signatário é o padrão.
 
 
 * **[Instalador completo do AEM Forms no JEE](https://experienceleague.adobe.com/pt-br/docs/experience-manager-65/content/forms/install-aem-forms/jee-installation/aem-forms-jee-supported-platforms)** - O service pack traz um instalador completo do AEM Forms no JEE que oferece suporte para várias combinações de software novas, incluindo:
@@ -196,7 +196,7 @@ A guia IPTC agora oferece suporte aos campos de texto [!UICONTROL Texto Alt] e [
   * MongoDB 6.0 <!-- it was previously MongoDB 4.4 -->
   * Conector JDBC do MySQL 8
 
-Se você estiver instalando ou planejando usar o software mais recente para o ambiente AEM 6.5 Forms no JEE, a Adobe recomenda usar o instalador completo do AEM 6.5.18.0 Forms no JEE. Para explorar a lista completa de softwares recém-adicionados e obsoletos, consulte a documentação do AEM Forms no JEE ou do AEM Forms no OSGi.
+Se você estiver instalando ou planejando usar o software mais recente para o ambiente AEM 6.5 Forms no JEE, a Adobe recomenda usar o instalador completo do AEM 6.5.18.0 Forms no JEE. Para explorar a lista completa de softwares recém-adicionados e obsoletos, consulte a documentação do AEM Forms no JEE ou OSGi.
 
 ## AEM 6.5, Service Pack 17 — 25 de maio de 2023
 
@@ -207,19 +207,19 @@ Se você estiver instalando ou planejando usar o software mais recente para o am
 
   Não é necessário navegar até o local do ativo e exibir suas propriedades para executar essas operações.
 
-* **O _Instantâneo_**&#x200B;do Dynamic Media permite que você visualize modificadores de imagens e otimizações de Imagem Inteligente — como saída WebP ou AVIF, compactação com reconhecimento de largura de banda e dimensionamento de Proporção de Pixel de Dispositivo — usando imagens de teste ou URLs de Mídia Dinâmica. Você pode comparar imediatamente como cada configuração afeta a qualidade e o tamanho do arquivo.
+* **O _Instantâneo_**&#x200B;do Dynamic Media permite que você visualize modificadores de imagem e otimizações de Imagem Inteligente — como saída, compactação e dimensionamento de WebP ou AVIF — usando imagens de teste ou URLs do Dynamic Media. Você pode comparar imediatamente como cada configuração afeta a qualidade e o tamanho do arquivo.
 Consulte [Instantâneo do Dynamic Media](https://experienceleague.adobe.com/pt-br/docs/experience-manager-learn/assets/dynamic-media/images/dynamic-media-snapshot).
 * **Streaming DASH com Dynamic Media** - Novo protocolo (DASH - Dynamic Adaptive Streaming por HTTP) iniciado para transmissão Adaptive Streaming na entrega de vídeo de Dynamic Media (com CMAF habilitado). Disponível agora para todas as regiões.
 * **Integração do Experience Manager Sites e dos fragmentos de conteúdo com o Assets Next-Generation Dynamic Media** - Os usuários agora podem usar seus ativos hospedados na nuvem no Experience Manager Sites 6.5. Eles podem criar e entregar esses ativos em instâncias locais ou do Managed Services.
 
 ### [!DNL Forms]
 
-* **[Forms adaptável no Editor de páginas do AEM](/help/forms/using/create-or-add-an-adaptive-form-to-aem-sites-page.md)** - Agora você pode usar o Editor de páginas do AEM para criar e adicionar vários formulários às páginas dos sites rapidamente. Essa funcionalidade permite que os autores de conteúdo criem uma experiência perfeita para a captura de dados nas páginas de sites, usando o potencial dos componentes de formulários adaptáveis, incluindo comportamento dinâmico, validações, integração de dados, geração de documentos de registro e automação de processos empresariais. É possível:
+* **[Forms adaptável no Editor de páginas do AEM](/help/forms/using/create-or-add-an-adaptive-form-to-aem-sites-page.md)** - Agora você pode usar o Editor de páginas do AEM para criar e adicionar vários formulários às páginas dos sites rapidamente. Esse recurso permite que os autores de conteúdo criem experiências de captura de dados perfeitas nas páginas do Sites usando componentes de formulários adaptáveis, incluindo comportamento dinâmico, validações, integração de dados, geração de documentos e automação de processos de negócios. É possível:
   * Crie um formulário adaptável arrastando e soltando componentes de formulário no componente de Contêiner do Forms adaptável no editor do AEM Sites ou em Fragmentos de experiência.
   * Use o Assistente do Forms adaptável no editor do AEM Sites para criar formulários independentes de qualquer página do Sites, fornecendo a liberdade de reutilizar esses formulários em várias páginas.
   * Adicionar vários formulários a uma página de site, simplificando a experiência do usuário e fornecendo maior flexibilidade.
 * **[Suporte ao reCAPTCHA Enterprise no Experience Manager Forms](/help/forms/using/captcha-adaptive-forms.md)** - Adição de suporte ao reCAPTCHA Enterprise no Experience Manager Forms. Essa capacidade oferece maior proteção contra atividades fraudulentas e spam, além do suporte existente ao Google reCAPTCHA v2.
-* **[Adição de suporte para Adobe Acrobat Sign para o Governo com Experience Manager Forms](/help/forms/using/adobe-sign-integration-adaptive-forms.md)** - O AEM Forms agora se integra ao Adobe Acrobat Sign para o Governo (compatível com FedRAMP). Essa integração oferece um nível avançado de conformidade e segurança para assinaturas eletrônicas com envios de formulários adaptáveis para contas associadas a órgãos governamentais (departamentos e agências governamentais). Integrações com o Adobe Acrobat Sign for Government permitem que parceiros e clientes governamentais da Adobe usem assinaturas eletrônicas no Adaptive Forms para algumas das linhas de negócios mais críticas e confidenciais. Essa camada adicional de segurança garante que todas as assinaturas eletrônicas sejam totalmente compatíveis com o nível moderado de conformidade do FedRAMP, proporcionando tranquilidade aos clientes governamentais da Adobe.
+* **[Adição de suporte para Adobe Acrobat Sign para o Governo com Experience Manager Forms](/help/forms/using/adobe-sign-integration-adaptive-forms.md)** - o AEM Forms agora se integra ao Adobe Acrobat Sign para o Governo (compatível com FedRAMP). Essa integração oferece um nível avançado de conformidade e segurança para assinaturas eletrônicas com envios de formulários adaptáveis para contas associadas ao governo (departamentos e agências governamentais). As integrações com o Adobe Acrobat Sign for Government permitem que os parceiros da Adobe e os clientes do governo usem assinaturas eletrônicas no Adaptive Forms para algumas das linhas de negócios mais críticas e confidenciais. Essa camada adicional de segurança garante que todas as assinaturas eletrônicas sejam totalmente compatíveis com a conformidade Moderada do FedRAMP, proporcionando maior confiança aos clientes governamentais da Adobe.
 * **Habilitar a integração do Salesforce com o Experience Manager Forms para troca de dados** - Configure a integração entre o Experience Manager Forms e o aplicativo do Salesforce usando o fluxo de credenciais do cliente OAuth 2.0. Essa capacidade permite a autenticação e autorização diretas e seguras do aplicativo e permite uma comunicação perfeita sem o envolvimento do usuário.
 * **Otimização e funcionalidade aprimorada do mecanismo de fluxo de trabalho**: aumente o desempenho dos mecanismos de fluxo de trabalho minimizando o número de instâncias de fluxo de trabalho. Além dos valores de status `COMPLETED` e `RUNNING`, o fluxo de trabalho também aceita três novos valores de status: `ABORTED`, `SUSPENDED` e `FAILED`.
 
@@ -237,4 +237,4 @@ Novo protocolo DASH (Dynamic Adaptive Streaming por HTTP) iniciado para transmis
 
 * [Os Componentes principais adaptáveis do Forms](https://experienceleague.adobe.com/pt-br/docs/experience-manager-core-components/using/adaptive-forms/introduction#features) são um conjunto de 24 componentes de código aberto compatíveis com BEM que são criados na base dos Componentes principais do WCM no Adobe Experience Manager. Esses componentes são de código aberto e fornecem aos desenvolvedores a capacidade de personalizar e estender esses componentes facilmente para atender às necessidades específicas de sua organização. Qualquer pessoa com habilidades existentes para personalizar [Componentes principais do WCM](https://experienceleague.adobe.com/pt-br/docs/experience-manager-core-components/using/get-started/authoring) pode personalizar e estilizar facilmente esses componentes.
 
-* O serviço Reader Extension no OSGi agora fornece opções separadas para habilitar direitos de uso de importação e exportação em uma PDF para importar ou exportar dados no Adobe Acrobat Reader.
+* O serviço Acrobat Reader Extension no OSGi agora fornece opções separadas para habilitar direitos de uso de importação e exportação em uma PDF para importar ou exportar dados no Adobe Acrobat Reader.

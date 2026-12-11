@@ -21,22 +21,22 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 1880cdd6fa659c17e8efb3854b9b9441ff22c2b2
+source-git-commit: bd56f95cfef9cca10d142d375dcfe45e974eb7db
 workflow-type: tm+mt
-source-wordcount: '4809'
+source-wordcount: '4787'
 ht-degree: 6%
 ---
 # Hotfixes do Adobe Experience Manager 6.5 Forms{#aem-form-hotfix}
 
-Este artigo lista as correções críticas implementadas para resolver problemas conhecidos, melhorar a estabilidade do sistema e aprimorar o desempenho geral do AEM Forms.
+Este artigo lista as correções críticas implementadas para resolver problemas conhecidos, melhorar a estabilidade do sistema e aprimorar o desempenho do AEM Forms.
 
 Este artigo se aplica ao AEM 6.5 Forms (não LTS). Para implantações do AEM 6.5 LTS, consulte [Hotfixes do Adobe Experience Manager Forms 6.5 LTS](https://experienceleague.adobe.com/pt-br/docs/experience-manager-65-lts/content/forms/adobe-experience-manager-forms-65-lts-hotfixes).
 
 >[!NOTE]
 >
-> Os hotfixes foram projetados para serem cumulativos, abrangendo todas as correções anteriores. Ao aplicar a correção mais recente a uma versão do, ele não apenas aborda o problema mais recente, mas também incorpora todas as correções de erros e aprimoramentos anteriores.
+> Os hotfixes são cumulativos, abrangendo todas as correções anteriores. Ao aplicar a correção mais recente a uma versão do, ele não apenas aborda o problema mais recente, mas também incorpora todas as correções de erros e aprimoramentos anteriores.
 >
-> Como a correção é cumulativa, aplicá-la enquanto estiver em um Service Pack anterior atualiza sua implantação com todas as correções lançadas até o Service Pack (inclusive), no qual a correção é criada, não apenas os problemas listados para essa correção.
+> A correção é cumulativa. A aplicação dele atualiza a implantação com todas as correções lançadas até o Service Pack em que a correção está incorporada, inclusive.
 
 ## Hotfixes para o AEM Forms {#hotfix-for-aem-forms}
 
@@ -74,7 +74,7 @@ Este artigo se aplica ao AEM 6.5 Forms (não LTS). Para implantações do AEM 6.
     <ol>
     <li>Abra o console OSGi em <code>http://&lt;host&gt;:&lt;port&gt;/lc/system/console/bundles</code>.</li>
     <li>Clique em <strong>Instalar/Atualizar</strong>.</li>
-    <li>Marque as caixas de seleção <strong>Iniciar pacote</strong> e <strong>Atualizar pacotes</strong>.</li>
+    <li>Marque as caixas de seleção <strong>Iniciar Pacote</strong> e <strong>Atualizar Pacotes</strong>.</li>
     <li>Clique em <strong>Escolher Arquivo</strong> e carregue o pacote baixado.</li>
     <li>Aguarde até que o log seja definido e o conjunto seja exibido como <strong>Ativo</strong>.</li>
     </ol>
@@ -388,9 +388,9 @@ Este artigo se aplica ao AEM 6.5 Forms (não LTS). Para implantações do AEM 6.
 Execute as seguintes etapas para baixar e instalar o Hotfix:
 
 1. Baixar [Hotfix](#hotfix-for-adaptive-forms) do link de Distribuição de Software.
-1. Extraia o arquivo de Hotfix para obter um pacote do Experience Manager (.zip) e arquivos de pacote (.jar).
-1. Carregue e instale o pacote (.zip) por meio do [Gerenciador de Pacotes](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager.html?lang=es#accessing).
-1. Abra os pacotes do gerenciador de configurações `https://server:host/system/console/bundles`, carregue e instale o pacote (.jar). O hotfix do está instalado.
+1. Para obter os arquivos do pacote (.zip) e do pacote (.jar) do Experience Manager, extraia o arquivo de Hotfix.
+1. Carregue e instale o pacote (.zip) usando o [Gerenciador de Pacotes](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager.html?lang=es#accessing).
+1. Navegue até os pacotes do gerenciador de configurações em `https://server:host/system/console/bundles`, carregue e instale o pacote (.jar). O hotfix do está instalado.
 
 ## Instalar um patch do JEE {#download-install-jee-patch}
 
