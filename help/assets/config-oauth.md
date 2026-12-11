@@ -173,7 +173,7 @@ Para usar APIs do Serviço de Conteúdo Inteligente, crie uma integração no Ad
 
 1. Adicione/modifique o **[!UICONTROL Nome da Credencial]** conforme necessário. Clique em **[!UICONTROL Avançar]**.
 
-1. Selecione o perfil de produto **[!UICONTROL Serviços de Conteúdo Inteligente]**. Clique em **[!UICONTROL Salvar API configurada]**. A API OAuth é adicionada às credenciais conectadas para uso posterior. Você pode copiar a [!UICONTROL Chave de API (ID do Cliente)] ou [!UICONTROL Gerar token de acesso] a partir dela.
+1. Select o perfil de produto **[!UICONTROL Smart Content Services]**. Clique em **[!UICONTROL Salvar API configurada]**. A API OAuth é adicionada às credenciais conectadas para uso posterior. Você pode copiar a [!UICONTROL Chave de API (ID do Cliente)] ou [!UICONTROL Gerar token de acesso] a partir dela.
 <!--
 1. On the **[!UICONTROL Select product profiles]** page, select **[!UICONTROL Smart Content Services]**. Click **[!UICONTROL Save configured API]**.
 
@@ -211,4 +211,4 @@ Para configurar a integração, use os valores dos campos [!UICONTROL ID DA CONT
 >
 >* [Visão geral e como treinar Tags Inteligentes](enhanced-smart-tags.md)
 >* [Configurar marcação inteligente](config-smart-tagging.md)
->* [Tutorial em vídeo sobre marcas inteligentes](https://experienceleague.adobe.com/docs/experience-manager-learn/assets/metadata/image-smart-tags.html?lang=pt-BR)
+>* [Tutorial em vídeo sobre marcas inteligentes](https://experienceleague.adobe.com/docs/experience-manager-learn/assets/metadata/image-smart-tags.html)

@@ -36,14 +36,14 @@ Depois que um [modelo de correspondência for criado no Gerenciamento de Corresp
 
 ### Visualizar uma correspondência {#preview-a-correspondence}
 
-Selecione a correspondência a ser visualizada usando as seguintes etapas:
+Select a carta para visualizar usando as seguintes etapas:
 
-1. Na página Cartas, selecione **Selecionar**.
-1. Selecione a letra apropriada tocando nela.
+1. Na página Cartas, selecione **Select**.
+1. Select a letra apropriada tocando nela.
 
-   ![Selecionar carta](assets/1_selectletter.png)
+   ![Carta do Select](assets/1_selectletter.png)
 
-   Selecionar carta
+   Carta do Select
 
 1. Para uma carta baseada no Dicionário de Dados, selecione **Visualizar** > **Visualizar**. Ou, para uma carta que não seja baseada em dicionário de dados, selecione **Visualizar**. Você também pode passar o mouse sobre uma correspondência (sem selecioná-la) e selecionar o ícone Visualização de correspondência para visualizá-la.
 
@@ -78,7 +78,7 @@ Na guia Dados, preencha os campos de layout e espaços reservados disponíveis.
 
 1. Insira os dados e as variáveis de conteúdo nos campos, conforme necessário. Preencha todos os campos obrigatórios marcados com um asterisco (&#42;) para habilitar o botão **Enviar**.
 
-   Selecione um valor de campo de dados na pré-visualização de correspondências do HTML para realçar o campo de dados correspondente na guia Data.
+   Select um valor de campo de dados na pré-visualização de correspondências do HTML para destacar o campo de dados correspondente na guia Data.
 
    ![Inserir dados na carta](assets/2_enterdata.png) ![2_1_enterdata](assets/2_1_enterdata.png)
 
@@ -86,7 +86,7 @@ Na guia Dados, preencha os campos de layout e espaços reservados disponíveis.
 
 Na guia content, gerencie o conteúdo, como fragmentos de documentos e variáveis de conteúdo na correspondência.
 
-1. Selecione **Conteúdo**. O Gerenciamento de correspondências exibe a guia Conteúdo da correspondência.
+1. **Conteúdo** do Select. O Gerenciamento de correspondências exibe a guia Conteúdo da correspondência.
 
    ![Guia Conteúdo - destacar módulo no conteúdo](assets/3_content.png)
 
@@ -101,7 +101,7 @@ Na guia content, gerencie o conteúdo, como fragmentos de documentos e variávei
    Para obter mais informações sobre as ações disponíveis para vários módulos na interface do usuário Criar correspondência, consulte [Ações e informações disponíveis na interface do usuário Criar correspondência](#actions-and-info-available-in-the-create-correspondence-content-tab).
 
 1. Para localizar módulos de conteúdo, use o campo Localizar. Insira o nome completo ou parcial ou o título do módulo de conteúdo para pesquisá-lo na correspondência.
-1. Selecione o ícone Exibir ( ![exibir](assets/display.png)) na frente de uma lista, texto, condição ou área de destino para exibi-lo ou ocultá-lo na correspondência.
+1. Select o ícone Exibir ( ![exibir](assets/display.png)) na frente de uma lista, texto, condição ou área de destino para exibi-lo ou ocultá-lo na correspondência.
 1. Para editar um módulo de texto incorporado ou editável, selecione o ícone relevante **Editar** ( ![edittextmodule](assets/edittextmodule.png)) ou clique duas vezes no módulo de texto relevante na visualização de correspondência.
 
    O sistema exibe um editor de texto para editar e formatar o texto.
@@ -150,18 +150,18 @@ Na guia content, gerencie o conteúdo, como fragmentos de documentos e variávei
 
    ![letterbackgroundcolor](assets/letterbackgroundcolor.png)
 
-   Você pode selecionar diretamente uma cor básica `**[A]**` presente na paleta de Cores Básicas ou selecionar **Selecionar** depois de usar o controle deslizante `**[B]**` para escolher a sombra apropriada da cor.
+   Você pode selecionar diretamente uma cor básica `**[A]**` presente na paleta de Cores Básicas ou selecionar **Select** depois de usar o controle deslizante `**[B]**` para escolher a sombra apropriada da cor.
 
-   Como opção, você também pode ir para a guia Avançado para selecionar o Matiz, a Luminosidade e a Saturação `**[C]**` apropriados para criar a cor precisa e selecionar Selecionar `**[D]**` para aplicar a cor e destacar o texto.
+   Opcionalmente, vá para a guia Avançado para selecionar o Matiz, a Luminosidade e a Saturação `**[C]**` apropriados para criar a cor precisa e, em seguida, selecione Select `**[D]**` para aplicar a cor e destacar o texto.
 
    ![textbackgroundcolor](assets/textbackgroundcolor.png)
 
-1. Faça as alterações apropriadas no conteúdo e formato e selecione **Salvar**. Selecione ( ![editnextmoduleccr](assets/editnextmoduleccr.png)) para mover-se entre módulos de texto editáveis ou selecione **Salvar e Avançar** para salvar as alterações e ir para o próximo módulo de texto editável.
+1. Faça as alterações apropriadas no conteúdo e formato e selecione **Salvar**. Select ( ![editnextmoduleccr](assets/editnextmoduleccr.png)) para se mover entre módulos de texto editáveis, ou selecione **Salvar e Avançar** para salvar as alterações e ir para o próximo módulo de texto editável.
 1. O sistema também exibe as variáveis não preenchidas para cada ramificação. Quando não há variáveis não preenchidas, as variáveis não preenchidas são mostradas como 0. Se houver uma variável não preenchida, é possível selecionar uma ramificação para expandi-la e localizar a variável não preenchida. Use a barra de ferramentas Conteúdo para Excluir o conteúdo, aumentar/diminuir o recuo do conteúdo e inserir quebras de página antes/depois do conteúdo.
 
    Você pode inserir quebras de página acima e abaixo dos módulos de dados mesmo quando eles fazem parte de listas e condições.
 
-1. Selecione Abrir/Fechar Variável de Conteúdo ( ![opfind entvariables](assets/opencontentvariables.png)) para abrir as variáveis de conteúdo e preenchê-las adequadamente.
+1. Variável de conteúdo de Abrir/Fechar do Select ( ![opfind entvariables](assets/opencontentvariables.png)) para abrir as variáveis de conteúdo e preenchê-las adequadamente.
 1. Depois de preencher corretamente a variável não preenchida, a contagem da variável não preenchida é definida como 0.
 
    Na interface do usuário Criar correspondência, a contagem de variáveis não preenchidas é exibida em cada nível da hierarquia de qualquer módulo que contenha pelo menos uma variável. Se um módulo contiver variáveis não preenchidas, a contagem será exibida no nível da variável, módulo, área de destino e modelo de correspondência.
@@ -218,9 +218,9 @@ Na guia content, gerencie o conteúdo, como fragmentos de documentos e variávei
 
 ### Gerenciar anexos {#manage-attachments}
 
-1. Selecione **Anexos**. O Gerenciamento de correspondências exibe os anexos disponíveis, conforme configurado durante a criação do modelo de correspondência.
+1. **Anexos** do Select. O Gerenciamento de correspondências exibe os anexos disponíveis, conforme configurado durante a criação do modelo de correspondência.
 1. Você pode optar por não enviar um anexo junto com a carta tocando no ícone de exibição e pode selecionar a cruz no anexo para excluí-lo da carta. Para os anexos especificados, ao criar um modelo de correspondência, como Obrigatório, os ícones Exibir e Excluir ficam desativados.
-1. Selecione o ícone de Acesso à biblioteca ( ![libraryaccess](assets/libraryaccess.png)) para acessar a Biblioteca de conteúdo e inserir ativos DAM como anexos.
+1. O Select exibe o ícone de Acesso à biblioteca ( ![libraryaccess](assets/libraryaccess.png)) para acessar a Biblioteca de conteúdo e inserir ativos DAM como anexos.
 
    >[!NOTE]
    >
@@ -369,7 +369,7 @@ A seguir estão os benefícios e a funcionalidade disponíveis na pré-visualiza
 
 **Vantagens dos formulários para dispositivos móveis/visualização do HTML**
 
-* **Selecione um valor de campo de dados para destacar o campo de dados correspondente**: na interface do usuário Criar correspondência, você pode selecionar um valor de campo de dados na correspondência para destacar o campo de dados correspondente na guia Dados. Para obter mais informações, consulte [Inserir dados](#enterdata).
+* **Select um valor de campo de dados para destacar o campo de dados correspondente**: na interface do usuário Criar correspondência, você pode selecionar um valor de campo de dados na correspondência para destacar o campo de dados correspondente na guia Dados. Para obter mais informações, consulte [Inserir dados](#enterdata).
 
 * **Suporte ao navegador**: os navegadores removem gradualmente o suporte para NPAPI, o que afeta a visualização da carta no PDF. A visualização da carta nos formulários HTML/móveis não é afetada por isso.
 * **Realçar conteúdo editável em uma correspondência**: na interface do usuário Criar correspondência, você pode selecionar Realçar conteúdo editável para realçar todo o conteúdo editável na correspondência em cinza. Para obter mais informações, consulte [Gerenciar conteúdo](#managecontent).

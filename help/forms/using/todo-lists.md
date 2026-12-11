@@ -173,7 +173,7 @@ Você pode ter permissão para adicionar, atualizar, excluir ou salvar quaisquer
 **Adicionar um anexo**
 
 1. Na guia **Anexos**, clique em **Procurar** para selecionar o arquivo a ser anexado.
-1. Selecione o nível **Permissões** para o anexo para outros usuários que participam do processo. Se você selecionar **Ler**, outros usuários poderão salvar o arquivo localmente. Se você selecionar uma das permissões de edição, outros usuários também poderão fazer upload de um novo arquivo para substituir seu anexo.
+1. Select o nível **Permissões** para o anexo para outros usuários que participam do processo. Se você selecionar **Ler**, outros usuários poderão salvar o arquivo localmente. Se você selecionar uma das permissões de edição, outros usuários também poderão fazer upload de um novo arquivo para substituir seu anexo.
 
    >[!NOTE]
    >
@@ -191,7 +191,7 @@ Você pode ter permissão para adicionar, atualizar, excluir ou salvar quaisquer
 
 **Atualizar um anexo**
 
-1. Clique em **Editar** para o anexo. Selecione o arquivo para substituir o anexo existente, clicando em **Procurar**.
+1. Clique em **Editar** para o anexo. Select o arquivo para substituir o anexo existente, clicando em **Procurar**.
 
 **Excluir um anexo**
 
@@ -246,7 +246,7 @@ Quando você conclui uma tarefa, dependendo da tarefa, uma caixa de diálogo de 
 
 1. Execute uma das seguintes etapas:
 
-   * Selecione a tarefa e clique no botão apropriado para a próxima etapa necessária no processo na parte inferior da lista.
+   * Select a tarefa e clique no botão apropriado para a próxima etapa necessária no processo, na parte inferior da lista.
    * Se o formulário não tiver botões e o botão Concluído no espaço de trabalho do AEM Forms estiver disponível, clique em **Concluído**.
    * Se o formulário tiver botões e o botão Concluído no espaço de trabalho do AEM Forms não estiver disponível, clique no botão apropriado no formulário para a próxima etapa necessária no processo.
 
@@ -270,13 +270,13 @@ Você pode enviar várias tarefas a partir da sua lista de Tarefas Pendentes. So
 >Essa opção estará disponível se o campo isMustOpenToComplete não estiver selecionado na etapa Atribuir tarefa no Workbench durante a criação de um processo.
 
 1. Na página Por- fazer, no painel esquerdo, selecione a sua lista de itens por- fazer individual. Todas as tarefas são exibidas no painel do meio.
-1. Selecione **Habilitar Modo em Massa**. As caixas de seleção aparecem na frente das tarefas na lista.
+1. Select **Habilitar Modo em Massa**. As caixas de seleção aparecem na frente das tarefas na lista.
 
    >[!NOTE]
    >
    >Essa opção não está disponível para tarefas para as quais o campo isMustOpenToComplete esteja selecionado na etapa Atribuir tarefa no Workbench, ao projetar um processo. As caixas de seleção dessas tarefas na lista de tarefas pendentes permanecem sempre desativadas.
 
-1. Selecione tarefas para aprovação em massa. É possível selecionar várias tarefas do mesmo processo, com os mesmos nomes de tarefa e as mesmas opções de roteiro. Depois de selecionar uma tarefa para aprovação, somente as tarefas com o mesmo processo, com os mesmos nomes de tarefa e as mesmas opções de roteiro permanecerão ativadas. O restante está desativado.
+1. Tarefas do Select para aprovação em massa. É possível selecionar várias tarefas do mesmo processo, com os mesmos nomes de tarefa e as mesmas opções de roteiro. Depois de selecionar uma tarefa para aprovação, somente as tarefas com o mesmo processo, com os mesmos nomes de tarefa e as mesmas opções de roteiro permanecerão ativadas. O restante está desativado.
 
    ![1_bulkapproval](assets/1_bulkapproval.png)
 
@@ -359,7 +359,7 @@ Lembre-se de que, para que um usuário veja uma tarefa em uma fila compartilhada
 1. Na guia **Filas** da guia **Preferências**, clique no ícone &quot;+&quot; de &#39;Usuários compartilhando minha fila no momento&#39;.
 1. Pesquise e selecione o nome do usuário.
 1. Clique no botão **Compartilhar** para compartilhar sua fila com o usuário selecionado.
-1. Selecione o nome do usuário e clique em **Compartilhar**.
+1. Select o nome do usuário e clique em **Compartilhar**.
 
    >[!NOTE]
    >
@@ -377,7 +377,7 @@ Se você tiver acesso à lista de tarefas pendentes de outro usuário, não pode
 
 1. Na guia **Preferências**, abra a guia **Filas**.
 1. Clique em &quot;+&quot; para as &quot;Filas de usuários às quais tenho acesso&quot;. Procure o nome do usuário na caixa de diálogo pop-up.
-1. Selecione o nome do usuário e clique em **Solicitar**.
+1. Select o nome do usuário e clique em **Solicitar**.
 
    >[!NOTE]
    >
@@ -405,8 +405,8 @@ Você pode definir uma pessoa padrão para a qual todas as suas tarefas serão e
 
 1. Para especificar como suas tarefas devem ser tratadas por padrão, selecione uma destas opções na lista **Quando Ausente: Usuário Padrão para Tarefas Ausentes**:
 
-   * Selecione **Não atribuir** para manter as tarefas em sua lista de tarefas pendentes até que você retorne.
-   * Selecione **Localizar Usuário** para procurar um usuário ao qual atribuir suas tarefas. Ao selecionar um usuário, você também pode exibir sua programação de ausência temporária.
+   * Select **Não atribua** para manter tarefas em sua lista de tarefas pendentes até que você retorne.
+   * Select **Localizar Usuário** para procurar um usuário ao qual atribuir suas tarefas. Ao selecionar um usuário, você também pode exibir sua programação de ausência temporária.
 
 1. Para definir exceções como padrão, clique em + para **Exceções do Processo**, selecione o processo para o qual criar uma exceção e selecione um usuário diferente ou selecione **Não atribuir** na lista **Está atribuído a**.
 

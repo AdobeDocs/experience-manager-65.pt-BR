@@ -55,13 +55,13 @@ Você pode segregar a delegação de itens com base nos modelos de fluxo de trab
 
 Execute as seguintes etapas para Ativar a configuração Ausência Temporária para sua conta e delegar seus Itens da Caixa de entrada a outro usuário:
 
-1. Faça logon na sua instância do AEM. Selecione o ícone ![Caixa de entrada](assets/bell.svg) e selecione **[!UICONTROL Exibir tudo]**. Uma lista dos itens da caixa de entrada é exibida.
-1. Selecione o ícone ![Exibir Seletor](assets/viewlist.svg) ou ![Exibir Seletor](assets/calendar.svg) ao lado do botão **[!UICONTROL Criar]** e selecione **[!UICONTROL Configurações]**. A caixa de diálogo de configurações é exibida.
+1. Faça logon na sua instância do AEM. Select o ícone ![Caixa de entrada](assets/bell.svg) e selecione **[!UICONTROL Exibir tudo]**. Uma lista dos itens da caixa de entrada é exibida.
+1. Select o ícone ![Exibir Seletor](assets/viewlist.svg) ou ![Exibir Seletor](assets/calendar.svg) ao lado do botão **[!UICONTROL Criar]** e selecione **[!UICONTROL Configurações]**. A caixa de diálogo de configurações é exibida.
 1. Abra a guia **[!UICONTROL Ausência Temporária]** na caixa de diálogo de configurações.
-1. Selecione o botão **[!UICONTROL Habilitar/Desabilitar]** para habilitar a configuração Ausência Temporária.
+1. Clique no botão **[!UICONTROL Habilitar/Desabilitar]** para habilitar a configuração Ausência Temporária.
 1. Especifique a **[!UICONTROL Hora de Início]** e a **[!UICONTROL Hora de Término]** para a configuração. Os itens são delegados somente durante o período especificado. Deixe o campo **[!UICONTROL Hora de Término]** vazio para delegar itens por um período indefinido.
 1. Marque a caixa de seleção **[!UICONTROL Encaminhar meus itens durante este período]**. Se você não selecionar a opção e não especificar um destinatário, seus itens não serão encaminhados a nenhum usuário. Embora você esteja ausente e a configuração esteja ativada, os itens permanecem na sua Caixa de entrada.
-1. Selecione **[!UICONTROL Adicionar Atribuído]**. Especifique um usuário no campo **[!UICONTROL Destinatário]** para poder delegar os itens. Especifique o **[!UICONTROL Modelo de Fluxo de Trabalho]** para poder delegar ao usuário especificado. É possível selecionar mais de um modelo de fluxo de trabalho.
+1. Select **[!UICONTROL Adicionar Atribuído]**. Especifique um usuário no campo **[!UICONTROL Destinatário]** para poder delegar os itens. Especifique o **[!UICONTROL Modelo de Fluxo de Trabalho]** para poder delegar ao usuário especificado. É possível selecionar mais de um modelo de fluxo de trabalho.
 
    Além disso, para atribuir todos os itens, independentemente do modelo de fluxo de trabalho, a um usuário específico, selecione **[!UICONTROL Todos os fluxos de trabalho]** na lista suspensa Modelo de fluxo de trabalho. <br>
 

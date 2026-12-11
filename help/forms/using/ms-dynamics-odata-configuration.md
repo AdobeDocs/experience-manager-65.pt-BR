@@ -133,7 +133,7 @@ Faça o seguinte para registrar um cliente OAuth em um computador do Ative Diret
 A configuração **MS Dynamics OData Cloud Service (OData Service)** vem com a configuração OData padrão. Para configurá-lo para se conectar com o serviço Microsoft Dynamics, faça o seguinte.
 
 1. Navegue até **[!UICONTROL Ferramentas > Cloud Services > Fontes de Dados]** e selecione a pasta de configuração `global`.
-1. Selecione a configuração **MS Dynamics OData Cloud Service (OData Service)** e selecione **[!UICONTROL Propriedades]**. A caixa de diálogo de propriedade de configuração do Cloud Service é aberta.
+1. Configuração do Select **MS Dynamics OData Cloud Service (OData Service)** e selecione **[!UICONTROL Propriedades]**. A caixa de diálogo de propriedade de configuração do Cloud Service é aberta.
 
    Na guia **Configurações de autenticação**:
 
@@ -158,7 +158,7 @@ Quando você instala o pacote do AEM Forms, um modelo de dados de formulário,**
 
 Ao abrir o modelo de dados de formulário pela primeira vez, ele se conecta ao serviço Microsoft Dynamics configurado e busca entidades da sua instância do Microsoft Dynamics. As entidades &quot;contact&quot; e &quot;lead&quot; da Microsoft Dynamics já estão adicionadas no modelo de dados de formulário.
 
-Para revisar o modelo de dados do formulário, acesse **[!UICONTROL Forms > Integrações de dados]**. Selecione o **Microsoft Dynamics FDM** e clique em **Editar** para abrir o modelo de dados de formulário no modo de edição. Como alternativa, você pode abrir o modelo de dados de formulário diretamente da seguinte URL:
+Para revisar o modelo de dados do formulário, acesse **[!UICONTROL Forms > Integrações de dados]**. Select **Microsoft Dynamics FDM** e clique em **Editar** para abrir o modelo de dados de formulário no modo de edição. Como alternativa, você pode abrir o modelo de dados de formulário diretamente da seguinte URL:
 
 `https://'[server]:[port]'/aem/fdm/editor.html/content/dam/formsanddocuments-fdm/ms-dynamics-fdm`
 

@@ -112,4 +112,4 @@ A página Atribuir Usuário lista os usuários que podem ser atribuídos a uma t
 
 1. Na caixa Procurar da página Atribuir usuário, digite parte ou todo o nome de usuário ou endereço de email necessário.
 1. Em Uso, selecione Nome ou Endereço de email e clique em Localizar. Os usuários que correspondem à pesquisa são exibidos.
-1. Selecione o usuário na lista e clique em OK. A página Histórico da Tarefa é exibida com a nova atribuição do usuário.
+1. Select o usuário na lista e clique em OK. A página Histórico da Tarefa é exibida com a nova atribuição do usuário.

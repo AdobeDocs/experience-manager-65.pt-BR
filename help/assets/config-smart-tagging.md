@@ -114,13 +114,13 @@ Para usar as APIs do Serviço de conteúdo inteligente, crie uma integração no
 * [!UICONTROL ID DA ORGANIZAÇÃO],
 * e [!UICONTROL CLIENT SECRET], para [!UICONTROL Configurações do Serviço de Marcação Inteligente da Assets] da configuração de nuvem em [!DNL Experience Manager].
 
-1. Acesse [https://developer.adobe.com](https://developer.adobe.com/) em um navegador. Selecione a conta apropriada e verifique se a organização associada tem a função de **administrador** do sistema.
+1. Acesse [https://developer.adobe.com](https://developer.adobe.com/) em um navegador. Select a conta apropriada e verifique se a organização associada tem a função de **administrador** do sistema.
 
 1. Crie um projeto com o nome que quiser. Clique em **[!UICONTROL Adicionar API]**.
 
 1. Na página **[!UICONTROL Adicionar uma API]**, selecione **[!UICONTROL Experience Cloud]** e escolha **[!UICONTROL Conteúdo inteligente]**. Clique em **[!UICONTROL Avançar]**.
 
-1. Selecione **[!UICONTROL Servidor a servidor OAuth]**. Clique em **[!UICONTROL Avançar]**.
+1. Select **[!UICONTROL Servidor a Servidor OAuth]**. Clique em **[!UICONTROL Avançar]**.
 Para obter detalhes sobre como fazer essa configuração, consulte a documentação do Developer Console, dependendo das suas necessidades:
 
    * Para obter uma visão geral, consulte *Autenticação de Servidor para Servidor* em developer.adobe.com.
@@ -128,7 +128,7 @@ Para obter detalhes sobre como fazer essa configuração, consulte a documentaç
    * Para migrar uma credencial JWT existente para uma credencial OAuth, consulte *Migração da credencial de conta de serviço (JWT) para a credencial de servidor para servidor OAuth* em developer.adobe.com.
 
 
-1. Na página **[!UICONTROL Selecionar perfis de produto]**, selecione **[!UICONTROL Serviços de Conteúdo Inteligente]** e clique na opção **[!UICONTROL Salvar API configurada]**.
+1. Na página **[!UICONTROL perfis de produto do Select]**, selecione **[!UICONTROL Serviços de Conteúdo Inteligente]** e clique na opção **[!UICONTROL Salvar API configurada]**.
 
    Uma página exibe mais informações sobre a configuração. Mantenha esta página aberta para copiar e adicionar esses valores nas [!UICONTROL Configurações do Serviço de Marcação Inteligente da Assets] da configuração de nuvem no [!DNL Experience Manager] para configurar marcas inteligentes.
 
@@ -156,7 +156,7 @@ Para obter detalhes sobre como fazer essa configuração, consulte a documentaç
    | Escopo | A ser fornecido por meio do [console Adobe Developer](https://developer.adobe.com/console/). |
    | ID da organização | A ser fornecido por meio do [console Adobe Developer](https://developer.adobe.com/console/). |
 
-1. Selecione a configuração criada e clique em **[!UICONTROL Verificar integridade]**.
+1. Select a configuração que você criou e clique em **[!UICONTROL Verificar integridade]**.
 
 1. Confirme a caixa de diálogo de verificação de integridade e clique em fechar assim que a configuração estiver no estado íntegro.
 
@@ -466,7 +466,7 @@ Para verificar se o Serviço de conteúdo inteligente é treinado em suas tags n
 
 1. Na interface [!DNL Experience Manager], vá para **[!UICONTROL Ferramentas]** > **[!UICONTROL Assets]** > **[!UICONTROL Relatórios]**.
 1. Na página **[!UICONTROL Relatórios de ativos]**, clique em **[!UICONTROL Criar]**.
-1. Selecione o relatório **[!UICONTROL Treinamento de Tags Inteligentes]** e clique em **[!UICONTROL Avançar]** na barra de ferramentas.
+1. Select o relatório **[!UICONTROL Treinamento de Tags Inteligentes]** e clique em **[!UICONTROL Avançar]** na barra de ferramentas.
 1. Especifique um título e uma descrição para o relatório. Em **[!UICONTROL Agendar relatório]**, deixe a opção **[!UICONTROL Agora]** selecionada. Se desejar agendar o relatório para posteriormente, selecione **[!UICONTROL Posteriormente]** e especifique uma data e hora. Em seguida, clique em **[!UICONTROL Criar]** na barra de ferramentas.
 1. Na página **[!UICONTROL Relatórios de ativos]**, selecione o relatório gerado. Para exibir o relatório, clique em **[!UICONTROL Exibir]** na barra de ferramentas.
 1. Revise os detalhes do relatório.
@@ -491,4 +491,4 @@ Para verificar se o Serviço de conteúdo inteligente é treinado em suas tags n
 >
 >* [Visão geral e como treinar Tags Inteligentes](enhanced-smart-tags.md)
 >* [Solução de problemas de marcas inteligentes para credenciais do OAuth](config-oauth.md)
->* [Tutorial em vídeo sobre marcas inteligentes](https://experienceleague.adobe.com/pt-br/docs/experience-manager-learn/assets/metadata/image-smart-tags)
+>* [Tutorial em vídeo sobre marcas inteligentes](https://experienceleague.adobe.com/en/docs/experience-manager-learn/assets/metadata/image-smart-tags)

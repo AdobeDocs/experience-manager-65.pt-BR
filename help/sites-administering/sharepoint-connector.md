@@ -142,7 +142,7 @@ Para lista de permissões pacotes no AEM, execute as seguintes etapas:
 
 1. Navegue até o Console de gerenciamento OSGi: http://localhost:4502/system/console/configMgr.
 1. Procure o serviço &quot;Apache Sling Login Admin Whitelist&quot;.
-1. Selecione **Ignorar a lista de permissões**.
+1. Select **Ignorar a lista de permissões**.
 1. Adicionar `com.day.cq.dam.cq-dam-jcr-connectors` à lista de permissões de pacotes padrão
 1. Clique em Salvar.
 

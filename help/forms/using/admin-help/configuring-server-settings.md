@@ -55,7 +55,7 @@ Se seus processos forem projetados e implementados sem a necessidade de enviar u
 > Verifique se o usuário tem privilégios de administrador para acessar o console do administrador.
 
 1. No console de administração, clique em Serviços > Fluxo de trabalho de formulários > Configurações do servidor > Configurações de email.
-1. Selecione Ativar mensagens de saída.
+1. Ativação de mensagens de saída pelo Select.
 1. Na caixa Servidor SMTP, digite o nome do servidor de email ou o endereço IP. Todas as mensagens de email de notificação do workflow de formulários são enviadas deste servidor de email.
 1. Nas caixas Nome de usuário e Senha, digite o nome de login e a senha a serem usados quando o servidor SMTP exigir autenticação. Deixe-os em branco se o logon anônimo for permitido.
 1. Na caixa Endereço de email, digite o endereço de email que será usado como o endereço de retorno para mensagens de email enviadas pelo workflow dos formulários.
@@ -108,7 +108,7 @@ Você pode enviar notificações de lembrete ao usuário ou grupo atribuído qua
 
 1. No console de administração, clique em Serviços > Fluxo de trabalho do Forms > Configurações do servidor > Notificações de tarefa.
 1. Em Tipo de notificação, clique em Lembrete (para usuários) ou Grupo - Lembrete (para grupos).
-1. Selecione Ativar lembrete ou Ativar grupo - lembrete.
+1. Select Habilita Lembrete ou Habilita Grupo - Lembrete.
 1. (Somente notificações do usuário) Para incluir um anexo do formulário e seus dados com a mensagem de email de lembrete, selecione Incluir dados do formulário.
 1. Na caixa Assunto, digite o texto da linha de assunto da mensagem de email. Este campo é pré-preenchido com texto padrão. Para obter detalhes sobre como personalizar esse campo, consulte [Personalização do conteúdo de notificações](configuring-server-settings.md#customizing-the-content-of-notifications).
 1. Na caixa Modelo de notificação, digite o texto para o corpo da mensagem de email. Este campo é pré-preenchido com texto padrão. Para obter detalhes sobre como personalizar esse campo, consulte [Personalização do conteúdo de notificações](configuring-server-settings.md#customizing-the-content-of-notifications).
@@ -122,7 +122,7 @@ Você pode enviar notificações de atribuição de tarefa a um usuário ou grup
 
 1. No console de administração, clique em Serviços > Fluxo de trabalho do Forms > Configurações do servidor > Notificações de tarefa.
 1. Em Tipo de notificação, clique em Atribuição de tarefa para usuários ou em Grupo - Atribuição de tarefa para grupos.
-1. Selecione Habilitar atribuição de tarefa para usuários ou Habilitar grupo - Atribuição de tarefa para grupos.
+1. Select Habilita a Atribuição de Tarefa para usuários ou Habilita Grupo - Atribuição de Tarefa para grupos.
 1. (Somente notificações do usuário) Para incluir um anexo do formulário e seus dados na mensagem de email de atribuição da tarefa, selecione Incluir dados do formulário.
 1. Na caixa Assunto, digite o texto da linha de assunto da mensagem de email. Este campo é pré-preenchido com texto padrão. Para obter detalhes sobre como personalizar esse campo, consulte [Personalização do conteúdo de notificações](configuring-server-settings.md#customizing-the-content-of-notifications).
 1. Na caixa Modelo de notificação, digite o texto para o corpo da mensagem de email. Este campo é pré-preenchido com texto padrão. Para obter detalhes sobre como personalizar esse campo, consulte [Personalização do conteúdo de notificações](configuring-server-settings.md#customizing-the-content-of-notifications).
@@ -136,7 +136,7 @@ Você pode enviar notificações de prazo final para usuários e grupos quando o
 
 1. No console de administração, clique em Serviços > Fluxo de trabalho do Forms > Configurações do servidor > Notificações de tarefa.
 1. Em Tipo de notificação, clique em Prazo (para usuários) ou Grupo - Prazo (para grupos).
-1. Selecione Ativar prazo ou Ativar grupo - prazo final.
+1. Select: Ativar prazo final ou Ativar grupo - prazo final.
 1. Na caixa Assunto, digite o texto da linha de assunto da mensagem de email. Este campo é pré-preenchido com texto padrão. Para obter detalhes sobre como personalizar esse campo, consulte [Personalização do conteúdo de notificações](configuring-server-settings.md#customizing-the-content-of-notifications).
 1. Na caixa Modelo de notificação, digite o texto para o corpo da mensagem de email. Este campo é pré-preenchido com texto padrão. Para obter detalhes sobre como personalizar esse campo, consulte [Personalização do conteúdo de notificações](configuring-server-settings.md#customizing-the-content-of-notifications).
 1. Na lista Formato da mensagem, selecione o formato em que a mensagem de email é enviada, HTML ou Texto. O formato padrão é HTML.
@@ -166,7 +166,7 @@ Se uma ramificação for interrompida (o processo é interrompido deliberadament
 
 1. No console de administração, clique em Serviços > Fluxo de trabalho do Forms > Configurações do servidor > Notificações do administrador.
 1. Em Tipo de notificação, clique em Ramificação paralisada.
-1. Selecione Habilitar ramificação paralisada.
+1. Select Habilita Ramificação Paralisada.
 1. Na caixa Endereço de email, digite os endereços dos usuários a serem notificados quando uma ramificação for interrompida. Use o formato user@domain.com e separe cada endereço com uma vírgula. Normalmente, esse endereço de email é para um administrador.
 1. Na caixa Assunto, digite o texto da linha de assunto da mensagem de email. Este campo é pré-preenchido com texto padrão. Para obter detalhes sobre como personalizar esse campo, consulte [Personalização do conteúdo de notificações](configuring-server-settings.md#customizing-the-content-of-notifications).
 1. Na caixa Modelo de notificação, digite o texto para o corpo da mensagem de email. Este campo é pré-preenchido com texto padrão. Para obter detalhes sobre como personalizar esse campo, consulte [Personalização do conteúdo de notificações](configuring-server-settings.md#customizing-the-content-of-notifications).
@@ -180,7 +180,7 @@ Se uma operação for interrompida (interrompida deliberadamente ou devido a um 
 
 1. No console de administração, clique em Serviços > Fluxo de trabalho do Forms > Configurações do servidor > Notificações do administrador.
 1. Em Tipo de notificação, clique em Operação interrompida.
-1. Selecione Habilitar Operação Paralisada.
+1. Operação de habilitação de paralisação do Select.
 1. Na caixa Endereços de email, digite os endereços dos usuários que serão notificados quando uma operação for interrompida. Use o formato user@domain.com e separe cada endereço com uma vírgula. Normalmente, esse endereço de email é para um administrador.
 1. Na caixa Assunto, digite o texto da linha de assunto da mensagem de email. Este campo é pré-preenchido com texto padrão. Para obter detalhes sobre como personalizar esse campo, consulte [Personalização do conteúdo de notificações](configuring-server-settings.md#customizing-the-content-of-notifications)
 1. Na caixa Modelo de notificação, digite o texto para o corpo da mensagem de email. Este campo é pré-preenchido com texto padrão. Para obter detalhes sobre como personalizar esse campo, consulte [Personalização do conteúdo de notificações](configuring-server-settings.md#customizing-the-content-of-notifications).
