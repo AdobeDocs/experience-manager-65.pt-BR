@@ -51,13 +51,13 @@ Você pode [atualizar](../../forms/using/upgrade.md) para a versão mais recente
 
 **Se houver uma atualização no local**
 
-Se você tiver executado uma atualização no local, a instância atualizada já terá os ativos e os documentos. No entanto, antes de usar os ativos e documentos, você deve instalar o [pacote de Compatibilidade do AEMFD](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=pt-BR) (inclui o pacote de Compatibilidade do Gerenciamento de Correspondências)
+Se você tiver executado uma atualização no local, a instância atualizada já terá os ativos e os documentos. No entanto, antes de usar os ativos e documentos, você deve instalar o [pacote de Compatibilidade do AEMFD](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=en) (inclui o pacote de Compatibilidade do Gerenciamento de Correspondências)
 
 Em seguida, atualize os ativos e documentos [executando o Utilitário de migração](#runningmigrationutility).
 
 **Se houver uma instalação fora do local**
 
-Se esta for uma instalação fora do local (nova), antes de usar os ativos e documentos, instale o [pacote de Compatibilidade do AEMFD](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=pt-BR) (inclui o pacote de Compatibilidade do Gerenciamento de Correspondências).
+Se esta for uma instalação fora do local (nova), antes de usar os ativos e documentos, instale o [pacote de Compatibilidade do AEMFD](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=en) (inclui o pacote de Compatibilidade do Gerenciamento de Correspondências).
 
 Em seguida, importe o pacote de ativos (zip ou cmp) para a nova configuração e atualize os ativos e documentos [executando o Utilitário de migração](#runningmigrationutility). A Adobe recomenda criar ativos na nova configuração somente após executar o utilitário de migração.
 
@@ -130,7 +130,7 @@ Quando você executa o Utilitário de Migração pela primeira vez, um log é cr
 
    * Migre os serviços de Configuração da AEM Forms Cloud para usar o novo paradigma de serviço de nuvem com reconhecimento de contexto, que inclui a interface de usuário habilitada para toque (em `/conf`). Ao migrar os serviços de Configuração na nuvem do AEM Forms, os serviços de nuvem no `/etc` são movidos para o `/conf`. Se você não tiver nenhuma personalização dos serviços de nuvem que dependa dos caminhos herdados (`/etc`), a Adobe recomenda executar o utilitário de migração depois de atualizar para a versão 6.5; use a interface de toque da configuração de nuvem para trabalhar mais. Se você tiver personalizações existentes do Cloud Services, continue usando a interface clássica na instalação atualizada até que as personalizações sejam atualizadas para se alinharem aos caminhos migrados (`/conf`) e execute o utilitário de migração.
 
-   Para migrar os **serviços em nuvem do AEM Forms**, que incluem o seguinte, selecione Migração de Configuração da Nuvem do AEM Forms (a migração de configuração da nuvem é independente do pacote de Compatibilidade do AEMFD). Selecione Migração de configurações da AEM Forms Cloud e, na página Migração de configurações, selecione **Iniciar migração**:
+   Para migrar os **serviços em nuvem do AEM Forms**, que incluem o seguinte, selecione Migração de Configuração da Nuvem do AEM Forms (a migração de configuração da nuvem é independente do pacote de Compatibilidade do AEMFD). Migração de configurações de nuvem do Select AEM Forms e, na página Migração de configurações, selecione **Iniciar migração**:
 
    * Serviços em nuvem do modelo de dados de formulário
 

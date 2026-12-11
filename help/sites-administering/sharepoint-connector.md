@@ -93,7 +93,7 @@ O conector é compatível com o seguinte:
 
 ### Instalação padrão {#standard-installation}
 
-A Distribuição de software é usada para distribuir recursos, exemplos e hot fixes do produto. Para obter detalhes, consulte a [documentação de Distribuição de software](https://experienceleague.adobe.com/docs/experience-cloud/software-distribution/home.html?lang=pt-BR#software-distribution).
+A Distribuição de software é usada para distribuir recursos, exemplos e hot fixes do produto. Para obter detalhes, consulte a [documentação de Distribuição de software](https://experienceleague.adobe.com/docs/experience-cloud/software-distribution/home.html#software-distribution).
 
 
 #### Integração com o AEM {#integrating-with-aem}
@@ -142,7 +142,7 @@ Para lista de permissões pacotes no AEM, execute as seguintes etapas:
 
 1. Navegue até o Console de gerenciamento OSGi: http://localhost:4502/system/console/configMgr.
 1. Procure o serviço &quot;Apache Sling Login Admin Whitelist&quot;.
-1. Selecione **Ignorar a lista de permissões**.
+1. Select **Ignorar a lista de permissões**.
 1. Adicionar `com.day.cq.dam.cq-dam-jcr-connectors` à lista de permissões de pacotes padrão
 1. Clique em Salvar.
 

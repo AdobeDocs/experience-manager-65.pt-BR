@@ -230,7 +230,7 @@ Esta tabela fornece algumas diretrizes que você pode usar para classificar suas
 
 ## Visão Geral da Criação de uma Carta {#overview-of-creating-a-letter}
 
-1. Selecione o layout apropriado que serve de base para a correspondência e crie uma.
+1. Select o layout apropriado que serve como base para a correspondência e cria uma correspondência.
 1. Adicione módulos de dados ou fragmentos de layout à correspondência e configure-os.
 1. Escolha para visualizar a correspondência.
 1. Edite e configure os campos, as variáveis, o conteúdo e os anexos.
@@ -248,17 +248,17 @@ Você precisa do seguinte em vigor primeiro para criar uma correspondência:
 
 ## Criar um modelo de carta {#create-a-letter-template}
 
-### Selecione um layout e insira as propriedades da correspondência {#select-a-layout-and-enter-the-letter-properties}
+### Select um layout e insira as propriedades da correspondência {#select-a-layout-and-enter-the-letter-properties}
 
-1. Selecione **Forms** > **Letras**.
+1. Select **Forms** > **Letras**.
 
-1. Selecione **Criar > Carta**. O Gerenciamento de correspondência exibe os layouts disponíveis (XDPs). Esses layouts vêm do Designer. Os layouts também incluem os modelos de correspondência fornecidos pelo Gerenciamento de correspondência pronto para uso. Para obter mais informações sobre modelos do Gerenciamento de correspondências, consulte [Modelos de carta de referência](/help/forms/using/reference-cm-layout-templates.md). Para adicionar seus próprios layouts, crie arquivos XDP (layout) no Designer e [carregue-os no AEM Forms](/help/forms/using/get-xdp-pdf-documents-aem.md).
+1. Select **Criar > Carta**. O Gerenciamento de correspondência exibe os layouts disponíveis (XDPs). Esses layouts vêm do Designer. Os layouts também incluem os modelos de correspondência fornecidos pelo Gerenciamento de correspondência pronto para uso. Para obter mais informações sobre modelos do Gerenciamento de correspondências, consulte [Modelos de carta de referência](/help/forms/using/reference-cm-layout-templates.md). Para adicionar seus próprios layouts, crie arquivos XDP (layout) no Designer e [carregue-os no AEM Forms](/help/forms/using/get-xdp-pdf-documents-aem.md).
 
    ![criar-carta](assets/create-letter.png)
 
-1. Selecione um layout tocando nele e selecione **Avançar**.
+1. Toque em Select em um layout e selecione **Avançar**.
 
-   ![Selecione o layout para criar uma carta](assets/selectlayout.png)
+   ![Layout do Select para criar uma carta](assets/selectlayout.png)
 
 1. Insira as propriedades para a correspondência e selecione **Salvar:**
 
@@ -266,12 +266,12 @@ Você precisa do seguinte em vigor primeiro para criar uma correspondência:
    * **Nome:** O nome exclusivo da carta. Não podem existir duas letras com o mesmo nome em nenhum estado. No campo Nome, você pode inserir apenas caracteres, números e hifens do idioma inglês. O campo Nome é preenchido automaticamente com base no campo Título. Os caracteres especiais, espaços, números e caracteres que não estão em inglês inseridos no campo Título são substituídos por hifens no campo Nome. Embora o valor no campo Título seja copiado automaticamente para o Nome, você pode editar o valor.
    * **Descrição (Opcional):** Descreva a letra da sua referência.
    * **Dicionário de Dados (Opcional)**: o Dicionário de Dados pode ser associado à correspondência. Os ativos inseridos posteriormente nesta correspondência devem ter o mesmo dicionário de dados que você escolheu para a correspondência aqui ou nenhum dicionário de dados.
-   * **Marcas (Opcional):** Selecione as marcas a serem aplicadas à correspondência. Você também pode digitar um nome de tag novo/personalizado e pressionar Enter para criá-lo.
-   * **Pós-processamento (Opcional):** Selecione o pós-processamento a ser aplicado ao modelo de carta. Existem processos de postagem prontos para uso e aqueles que você criou usando o AEM, como email e impressão.
+   * **Marcas (Opcional):** Select as marcas a serem aplicadas à correspondência. Você também pode digitar um nome de tag novo/personalizado e pressionar Enter para criá-lo.
+   * **Pós-processamento (Opcional):** Select o pós-processamento a ser aplicado ao modelo de correspondência. Existem processos de postagem prontos para uso e aqueles que você criou usando o AEM, como email e impressão.
 
    ![Propriedades de correspondência](assets/createcorrespondenceproperties.png)
 
-1. O sistema exibe a mensagem: &quot;Letter created successfully&quot; (Carta criada com êxito). (na mensagem de alerta) Selecione **Abrir** para configurar os módulos de dados e fragmentos de layout nela. Ou selecione **Concluído** para voltar à página anterior.
+1. O sistema exibe a mensagem: &quot;Letter created successfully&quot; (Carta criada com êxito). (na mensagem de alerta) Select **Open** para configurar os módulos de dados e fragmentos de layout nela. Ou selecione **Concluído** para voltar à página anterior.
 
    ![Mensagem de alerta: carta criada com êxito](assets/createcorrespondencecreated.png)
 
@@ -285,11 +285,11 @@ Quando depois de criar uma correspondência, você seleciona Abrir, o Gerenciame
 >
 >Você também pode optar por selecionar o ícone Editar de uma correspondência na página Cartas para Inserir módulos de dados e fragmentos de layout em uma correspondência e configurá-los.
 
-1. Selecione **Inserir** para cada um dos subformulários e selecione Módulos de dados ou um Fragmento de layout para inserir em cada um dos subformulários.
+1. Select **Insert** para cada um dos subformulários e selecione Módulos de Dados ou um Fragmento de Layout para inserir em cada um dos subformulários.
 
    ![Inserir módulos de dados e fragmentos de layout](assets/insertdmandlf.png)
 
-1. Selecione Módulo de dados ou Fragmento de layout para essas opções para cada um dos subformulários e escolha os Módulos de dados ou os Fragmentos de layout a serem inseridos. Um fragmento de layout permite inserir ainda mais módulos de dados ou fragmentos de layout nele, de acordo com o design (até quatro níveis).
+1. Módulo de dados do Select ou fragmento de layout para essas opções para cada um dos subformulários e escolha os Módulos de dados ou os Fragmentos de layout a serem inseridos. Um fragmento de layout permite inserir ainda mais módulos de dados ou fragmentos de layout nele, de acordo com o design (até quatro níveis).
 
    ![nestedlf](assets/nestedlf.png)
 
@@ -315,8 +315,8 @@ Quando depois de criar uma correspondência, você seleciona Abrir, o Gerenciame
    Nesta página, você também pode fazer o seguinte para cada um dos ativos nos subformulários:
 
    1. **Alterar a ordem dos ativos**: arraste e solte um ativo que contenha o ícone de reordenação de um ativo ( ![arrastar e soltar](assets/dragndrop.png)).
-   1. **Excluir ativos**: selecione o ícone Excluir ao lado de um ativo para excluí-lo.
-   1. **Visualizar ativos**: selecione o ícone mostrar visualização ( ![showpreview](assets/showpreview.png)) ao lado de um ativo.
+   1. **Excluir ativos**: o Select exibe o ícone Excluir ao lado de um ativo para excluí-lo.
+   1. **Visualizar ativos**: o Select exibe o ícone mostrar visualização ( ![showpreview](assets/showpreview.png)) ao lado de um ativo.
 
 1. Selecione **Próximo**.
 1. A página Dados detalha como os campos de dados e as variáveis são usados no modelo. Os dados podem ser vinculados a fontes de dados, como um dicionário de dados ou uma entrada do usuário. Cada campo define propriedades a partir das quais o dicionário de dados mapeia os dados ou qual legenda é exibida para os campos de entrada do usuário.
@@ -352,13 +352,13 @@ Quando depois de criar uma correspondência, você seleciona Abrir, o Gerenciame
 
 ### Configurar os anexos {#set-up-the-attachments}
 
-1. Selecione **Adicionar ativo**.
-1. Na tela Selecionar ativo, selecione os ativos a serem anexados com a carta e selecione **Concluído**. Primeiro, é necessário carregar os ativos no Assets. É recomendável anexar somente documentos do PDF e do Microsoft Office, mas também imagens. Para obter mais informações sobre como carregar ativos no DAM, consulte [Carregando o Assets](/help/assets/manage-assets.md).
+1. Select **Adicionar ativo**.
+1. Na tela Select Asset, selecione os ativos a serem anexados com a carta e selecione **Concluído**. Primeiro, é necessário carregar os ativos no Assets. É recomendável anexar somente documentos do PDF e do Microsoft Office, mas também imagens. Para obter mais informações sobre como carregar ativos no DAM, consulte [Carregando o Assets](/help/assets/manage-assets.md).
 1. Para bloquear a ordem dos ativos na lista de modo que o Ajuste de Declarações não possa alterar a ordem, selecione **Bloquear Ordem**. Se você não selecionar esta opção, o Ajuste de Reivindicações poderá alterar a ordem dos itens da lista.
 1. Para alterar a ordem dos ativos, arraste e solte um ativo que contenha o ícone de reordenação de um ativo ( ![arrastar e soltar](assets/dragndrop.png)).
-1. Selecione **Editar** na frente de um anexo e especifique um anexo como Obrigatório se não quiser que o autor o exclua. Especifique um anexo como Selecionado se quiser que ele seja pré-selecionado na interface CCR.
-1. Selecione **Acesso à biblioteca** para conceder acesso à biblioteca. Se o Acesso à biblioteca estiver ativado, o Ajustador de solicitações poderá acessar a biblioteca de conteúdo ao criar uma correspondência e inserir anexos.
-1. Selecione **Configuração de Anexos** e especifique o número máximo de anexos.
+1. Select **Edit** na frente de um anexo e especifique um anexo como Mandatory se não quiser que o autor o exclua. Especifique um anexo como Selecionado se quiser que ele seja pré-selecionado na interface CCR.
+1. Select **Acesso à biblioteca** para conceder acesso à biblioteca. Se o Acesso à biblioteca estiver ativado, o Ajustador de solicitações poderá acessar a biblioteca de conteúdo ao criar uma correspondência e inserir anexos.
+1. **Configuração de Anexos** do Select e especifique o número máximo de anexos.
 
 1. Selecione **Salvar**. Sua correspondência é criada e listada na página Cartas.
 
@@ -484,7 +484,7 @@ Os seguintes valores na tabela
 Você pode usar um modelo de correspondência existente para criar rapidamente um modelo de correspondência com propriedades, conteúdo e ativos herdados semelhantes, como fragmentos de documento e dicionário de dados. Para fazer isso, copie e cole uma carta.
 
 1. Na página Cartas, selecione uma ou mais letras. A interface do usuário do exibe o ícone Copiar.
-1. Selecione Copiar. A interface exibe o ícone Colar. Você também pode optar por entrar em uma pasta antes de colar. Pastas diferentes podem conter ativos com os mesmos nomes. Para obter mais informações sobre pastas, consulte [Pastas e organização de ativos](/help/forms/using/import-export-forms-templates.md#folders-and-organizing-assets).
-1. Selecione Colar. A caixa de diálogo Colar é exibida. Se você estiver copiando e colando as letras no mesmo local, o sistema atribuirá automaticamente nomes e títulos às novas cópias de letras, mas você poderá editar os títulos e nomes das letras.
+1. Select Copy. A interface exibe o ícone Colar. Você também pode optar por entrar em uma pasta antes de colar. Pastas diferentes podem conter ativos com os mesmos nomes. Para obter mais informações sobre pastas, consulte [Pastas e organização de ativos](/help/forms/using/import-export-forms-templates.md#folders-and-organizing-assets).
+1. Select Colar. A caixa de diálogo Colar é exibida. Se você estiver copiando e colando as letras no mesmo local, o sistema atribuirá automaticamente nomes e títulos às novas cópias de letras, mas você poderá editar os títulos e nomes das letras.
 1. Se necessário, edite o Título e o Nome com os quais deseja salvar a cópia da carta.
-1. Selecione Colar. A cópia da carta é criada. Agora você pode fazer as alterações necessárias na carta recém-criada.
+1. Select Colar. A cópia da carta é criada. Agora você pode fazer as alterações necessárias na carta recém-criada.

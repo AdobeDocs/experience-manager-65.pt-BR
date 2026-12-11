@@ -54,8 +54,8 @@ A Solução de gerenciamento de correspondência é compatível com dois tipos d
 
 ### Criar texto {#create-text}
 
-1. Selecione **Forms** > **Fragmentos de documento**.
-1. Selecione **Criar** > **Texto** Ou selecione um ativo de texto e selecione **Editar**.
+1. Select **Forms** > **Fragmentos de documento**.
+1. Select **Criar** > **Texto** Ou selecione um ativo de texto e selecione **Editar**.
 1. Especifique as seguintes informações para o texto:
 
    * **Título: (opcional)** Insira o título para o ativo de texto. Os títulos não precisam ser exclusivos e podem ter caracteres especiais e caracteres que não estejam em inglês. Os textos são referenciados por seus títulos (quando disponíveis), como em miniaturas e propriedades de ativos.
@@ -76,15 +76,15 @@ A Solução de gerenciamento de correspondência é compatível com dois tipos d
 
    * **Link**: inserir o link [hipertexto](#insert-hyperlink) no texto.
    * **Repetir**: a opção Repetir imprime o elemento de coleção no Dicionário de Dados usando um delimitador.
-   * **Condição**: selecione para inserir uma condição. Inserir texto com base na condição. Se a condição for verdadeira, o texto será visível na letra; caso contrário, não será.
+   * **Condição**: Select para inserir uma condição. Inserir texto com base na condição. Se a condição for verdadeira, o texto será visível na letra; caso contrário, não será.
    * **Adicionar descrição**: adicione a anotação a um texto. Esses metadados são visíveis para o Autor, mas não são parte da carta criada.
    * **Quebra de Página**: se você definir o atributo de quebra de página de um módulo de texto como false, o módulo de texto não quebra entre páginas.
 
    Um editor de texto é aberto. Insira o texto. A barra de ferramentas muda dependendo do tipo de edição que você escolher fazer: Parágrafo, Alinhamento ou Listagem:
 
-   ![Selecionar tipo de barra de ferramentas](assets/toolbarselection.png)
+   ![Tipo de Select da barra de ferramentas](assets/toolbarselection.png)
 
-   Selecione o tipo de barra de ferramentas: Parágrafo, Alinhamento ou Listagem
+   Tipo de Select da barra de ferramentas: Parágrafo, Alinhamento ou Listagem
 
    ![Barra de ferramentas de parágrafo](assets/fonteditingtoolbar.png)
 
@@ -123,9 +123,9 @@ A Solução de gerenciamento de correspondência é compatível com dois tipos d
 
    ![textbackgroundcolorplied](assets/textbackgroundcolorapplied.png)
 
-   Você pode selecionar diretamente uma cor básica `**[A]**` presente na paleta de Cores Básicas ou selecionar **Selecionar** depois de usar o controle deslizante `**[B]**` para escolher a sombra apropriada da cor.
+   Você pode selecionar diretamente uma cor básica `**[A]**` presente na paleta de Cores Básicas ou selecionar **Select** depois de usar o controle deslizante `**[B]**` para escolher a sombra apropriada da cor.
 
-   Como opção, você também pode ir para a guia Avançado para selecionar o Matiz, a Luminosidade e a Saturação `**[C]**` apropriados para criar a cor precisa e selecionar Selecionar `**[D]**` para aplicar a cor e destacar o texto.
+   Opcionalmente, vá para a guia Avançado para selecionar o Matiz, a Luminosidade e a Saturação `**[C]**` apropriados para criar a cor precisa e, em seguida, selecione Select `**[D]**` para aplicar a cor e destacar o texto.
 
    ![textbackgroundcolor-1](assets/textbackgroundcolor-1.png)
 
@@ -153,9 +153,9 @@ A Solução de gerenciamento de correspondência é compatível com dois tipos d
 
 Execute as seguintes etapas para criar um hiperlink em um ativo de texto:
 
-1. Selecione o texto ou o objeto de modelo de dados no editor de texto.
+1. Select o texto ou o objeto de modelo de dados no editor de texto.
 
-2. Selecione **[!UICONTROL Link]**. Selecione o campo **[!UICONTROL Texto Alternativo]** para remover o nome ou texto do objeto de modelo de dados existente.
+2. Select **[!UICONTROL Link]**. Campo **[!UICONTROL Alt Text]** do Select para remover o nome ou texto do objeto de modelo de dados existente.
 
 3. Especifique a URL e selecione ![Salvar](assets/save_icon.svg).
 
@@ -171,7 +171,7 @@ O recurso Localizar e substituir permite procurar (e substituir) qualquer cadeia
 
 1. Abra o módulo de texto no editor de texto.
 
-1. Selecione Localizar e substituir.
+1. Localizar e substituir Select.
 1. Insira o texto a ser pesquisado na caixa de texto Localizar e pressione Localizar. O texto de pesquisa é destacado no módulo de texto.
 1. Para procurar a próxima instância do texto, pressione Localizar novamente.
 
@@ -198,7 +198,7 @@ O recurso Localizar e substituir permite procurar (e substituir) qualquer cadeia
 #### Para pesquisar e substituir texto em um módulo de texto {#to-search-and-replace-text-in-a-text-module}
 
 1. Abra o módulo de texto no editor de texto.
-1. Selecione Localizar e substituir.
+1. Localizar e substituir Select.
 1. Digite o texto a ser pesquisado na caixa de texto Localizar e o texto a ser substituído pelo texto localizado e pressione Substituir.
 1. Se o texto de pesquisa for encontrado, ele será substituído pelo texto Substituir.
 
@@ -244,9 +244,9 @@ Uma lista é um grupo de conteúdo relacionado que pode ser usado em um modelo d
 * **Carta**: uma lista alfabética com a opção de minúsculas (a,b,...) e maiúsculas (A, B,...) cartas.
 * **Personalizado**: você pode criar qualquer tipo Numerado/Letterado e valores de prefixo e sufixo de sua escolha.
 
-1. Selecione **Forms** > **Fragmentos de documento**.
+1. Select **Forms** > **Fragmentos de documento**.
 
-1. Selecione **Criar** > **Lista**.
+1. Select **Criar** > **Lista**.
 
 1. Especifique as seguintes informações para a lista:
 
@@ -254,13 +254,13 @@ Uma lista é um grupo de conteúdo relacionado que pode ser usado em um modelo d
    * **Nome:** O nome exclusivo da lista. Não pode haver dois ativos (texto, condição ou lista) em nenhum estado com o mesmo nome. No campo Nome, você pode inserir apenas caracteres, números e hifens do idioma inglês. O campo Nome é preenchido automaticamente com o valor no campo Título. Os caracteres especiais, espaços, números e caracteres que não estão em inglês inseridos no campo Título são substituídos por hifens no campo Nome. Embora o valor no campo Título seja copiado automaticamente para o Nome, você pode editar o valor.
    * **Descrição (Opcional)**: digite uma descrição do ativo.
    * **Dicionário de Dados (Opcional)**: como opção, selecione o dicionário de dados ao qual se conectar. Somente ativos que usam o mesmo dicionário de dados que a lista, ou ativos que não têm um dicionário de dados atribuído, podem ser adicionados à lista. Atribuir um dicionário de dados a uma lista facilita que a pessoa que cria um modelo de correspondência encontre a lista apropriada.
-   * **Marcas (Opcional)**: selecione as marcas a serem aplicadas. Você também pode digitar o nome de uma nova tag e criá-la. (A nova marca é criada quando você seleciona **Salvar**.)
+   * **Marcas (Opcional)**: Select as marcas a serem aplicadas. Você também pode digitar o nome de uma nova tag e criá-la. (A nova marca é criada quando você seleciona **Salvar**.)
 
 1. Selecione **Próximo**.
-1. Selecione **Adicionar ativo**.
-1. Para adicionar ativos à lista, selecione-os na página Selecionar Assets e selecione **Concluído**.
+1. Select **Adicionar ativo**.
+1. Para adicionar ativos à lista, selecione-os na página Assets do Select e selecione **Concluído**.
 
-   ![Selecionar ativos para adicionar à lista](assets/selectassets.png)
+   ![Ativos do Select a serem adicionados à lista](assets/selectassets.png)
 
 1. Os ativos são adicionados à página Itens de lista.
 Para alterar a ordem dos ativos na lista, selecione e mantenha pressionado o ícone de setas ( ![arrastar e soltar](assets/dragndrop.png) ) e arraste e solte. Quando o usuário abre um modelo de correspondência na interface do usuário Criar correspondência, o conteúdo é montado na ordem definida aqui.
@@ -273,7 +273,7 @@ Para alterar a ordem dos ativos na lista, selecione e mantenha pressionado o íc
    * **Ordem de Bloqueio**: para bloquear a ordem dos ativos na lista de forma que o Ajuste de Declarações não possa alterar a ordem, selecione Ordem de Bloqueio. Se você não selecionar esta opção, o Ajuste de Reivindicações poderá alterar a ordem dos itens da lista.
 
    * **Adicionar Marcadores**: use essa opção para aplicar um estilo de marcador ou numeração ao módulo. Você pode usar um estilo de lista pré-criado ou um personalizado. Você também pode especificar o texto a ser exibido antes e depois de cada um dos itens da lista.
-   * **Quebra de Página**: selecione esta opção ( ![quebra](assets/break.png)) para adicionar uma quebra de página entre o conteúdo da lista. Quando esta opção não está selecionada ( ![nobreak](assets/nobreak.png)), se o conteúdo da lista estiver estourando para a próxima página, a lista inteira será deslocada para a próxima página em vez de quebrar na página entre a lista.
+   * **Quebra de Página**: Select esta opção ( ![break](assets/break.png)) para adicionar uma quebra de página entre o conteúdo da lista. Quando esta opção não está selecionada ( ![nobreak](assets/nobreak.png)), se o conteúdo da lista estiver estourando para a próxima página, a lista inteira será deslocada para a próxima página em vez de quebrar na página entre a lista.
 
    * **Configuração de atribuição**: use esta opção para especificar o número mínimo e máximo de ativos que podem ser adicionados à lista.
 
@@ -318,8 +318,8 @@ O Editor de condições permite especificar uma condição padrão. Se o valor d
 
 ### Criar uma condição {#create-a-condition}
 
-1. Selecione **Forms** > **Fragmentos de documento**.
-1. Selecione **Criar > Condição**.
+1. Select **Forms** > **Fragmentos de documento**.
+1. Select **Criar > Condição**.
 1. Especifique as seguintes informações para a lista:
 
    * **Título (Opcional):** Insira o título para a condição. O título não precisa ser exclusivo e pode ter caracteres especiais e caracteres que não estejam em inglês. As condições são referenciadas por seus títulos (quando disponíveis), como em miniaturas e propriedades de ativos.
@@ -329,17 +329,17 @@ O Editor de condições permite especificar uma condição padrão. Se o valor d
    * **Marcas (Opcional)**: como opção, selecione as marcas a serem aplicadas. Você também pode digitar o nome de uma nova tag e criá-la. (A nova marca é criada quando você seleciona **Salvar**.)
 
 1. Selecione **Próximo**.
-1. Selecione **Adicionar ativo**.
-1. Para adicionar um ativo à Condição, selecione-o na página Selecionar Assets e selecione **Concluído**. Os ativos são adicionados ao painel Expressão.
+1. Select **Adicionar ativo**.
+1. Para adicionar um ativo à Condição, selecione-o na página Assets do Select e selecione **Concluído**. Os ativos são adicionados ao painel Expressão.
 1. Você pode selecionar as seguintes opções para especificar como a condição se comporta no tempo de execução:
 
    * **Desabilitar Avaliação de Vários Resultados\Habilitar Avaliação de Vários Resultados**: Quando esta opção está habilitada (aparece como &quot;Habilitar Vários...&quot;), todas as condições são avaliadas e o resultado é a soma de todas as condições verdadeiras. Se essa opção estiver desativada (aparece como &quot;Desativar várias...&quot;) então, somente a primeira condição que for considerada verdadeira será avaliada e se tornará a saída da condição.
-   * **Quebra de Página**: selecione esta opção ( ![break](assets/break.png)) para adicionar uma quebra de página entre os módulos das condições. Quando esta opção não está selecionada ( ![nobreak](assets/nobreak.png)), se uma condição estiver estourando na próxima página, toda a condição será deslocada para a próxima página em vez de ser quebrada na página entre a condição.
+   * **Quebra de Página**: Select esta opção ( ![break](assets/break.png)) para adicionar uma quebra de página entre os módulos das condições. Quando esta opção não está selecionada ( ![nobreak](assets/nobreak.png)), se uma condição estiver estourando na próxima página, toda a condição será deslocada para a próxima página em vez de ser quebrada na página entre a condição.
 
 1. Para alterar a ordem dos ativos na condição, selecione e mantenha pressionado o ícone de setas ( ![arrastar e soltar](assets/dragndrop.png) ) e arraste e solte. Quando o usuário abre um modelo de correspondência na interface do usuário Criar correspondência, o conteúdo é montado na ordem definida aqui.
-1. Selecione **Excluir** para excluir a linha. Se você selecionar Excluir na linha padrão, apenas as informações do ativo serão apagadas.
-1. Selecione **Copiar** para duplicar uma linha.
-1. Selecione **Editar** para alterar o ativo ou editar a expressão.
+1. Select **Excluir** para excluir a linha. Se você selecionar Excluir na linha padrão, apenas as informações do ativo serão apagadas.
+1. Select **Copy** para duplicar uma linha.
+1. Select **Edit** para alterar o ativo ou editar a expressão.
 
    Além disso:
 
@@ -407,8 +407,8 @@ Para obter um exemplo detalhado do uso de tabelas estáticas e dinâmicas em fra
 
 ### Criação de um fragmento de layout {#creating-a-layout-fragment}
 
-1. Selecione **Criar** > **Fragmento de layout**.
-1. O Gerenciamento de correspondência exibe os XDPs disponíveis. Selecione o XDP no qual você deseja basear o fragmento de layout e selecione **Próximo**.
+1. Select **Criar** > **Fragmento de layout**.
+1. O Gerenciamento de correspondência exibe os XDPs disponíveis. Select o XDP no qual você deseja basear o fragmento de layout e selecione **Próximo**.
 1. Especifique as seguintes informações para o layout:
 
    * **Título (Opcional):** Insira o título do fragmento de layout. O título não precisa ser exclusivo e pode ter caracteres especiais e caracteres que não estejam em inglês. Os fragmentos de layout são referenciados por seus títulos (quando disponíveis), como em miniaturas e propriedades de ativos.
@@ -416,11 +416,11 @@ Para obter um exemplo detalhado do uso de tabelas estáticas e dinâmicas em fra
    * **Descrição (Opcional)**: descrição que aparece na lista da interface de usuário Gerenciar Assets.
    * **Marcas (Opcional)**: como opção, selecione as marcas a serem aplicadas à condição. Você também pode digitar o nome de uma nova tag e criá-la.
 
-1. Selecione a guia **Tabela** e especifique as seguintes informações para o layout:
+1. Select a guia **Tabela** e especifique as seguintes informações para o layout:
 
-   * **Configuração de**: selecione a tabela que está sendo configurada.Como um sufixo para o nome da tabela na lista suspensa é (Estático), se a tabela for estática, ou (Dinâmico), se a tabela for dinâmica. As tabelas estáticas contêm um número fixo de linhas. As tabelas estáticas podem conter áreas de destino e campos. Esses campos e área de destino não podem ser vinculados a DDEs repetitivos. Os dados vinculados às células da tabela determinam o número de linhas das tabelas dinâmicas.
+   * **Configuração de**: Select a tabela que está sendo configurada.Como um sufixo para o nome da tabela na lista suspensa é (Estático), se a tabela for estática, ou (Dinâmico), se a tabela for dinâmica. As tabelas estáticas contêm um número fixo de linhas. As tabelas estáticas podem conter áreas de destino e campos. Esses campos e área de destino não podem ser vinculados a DDEs repetitivos. Os dados vinculados às células da tabela determinam o número de linhas das tabelas dinâmicas.
 
-   * **Linhas**: selecione o número de linhas para o layout. A contagem de linhas configurada deve ser maior ou igual à contagem de linhas original.
+   * **Linhas**: Select o número de linhas do layout. A contagem de linhas configurada deve ser maior ou igual à contagem de linhas original.
    * **Colunas**: selecione o número de colunas para o layout. A contagem de colunas configurada deve ser maior ou igual à contagem de colunas original.
 
    Para cada coluna são necessários os seguintes detalhes:
@@ -561,7 +561,7 @@ Este exemplo mostra como criar uma tabela dinâmica e uma tabela estática, vinc
 Para criar rapidamente um fragmento de documento com propriedades e conteúdo semelhantes a um fragmento de documento existente, você pode copiá-lo e colá-lo.
 
 1. Na lista de fragmentos de documento, selecione um ou mais fragmentos de documento. A interface do usuário do exibe o ícone Copiar.
-1. Selecione Copiar. A interface exibe o ícone Colar. Você também pode optar por entrar em uma pasta antes de colar. Pastas diferentes podem conter ativos com os mesmos nomes. Para obter mais informações sobre pastas, consulte [Pastas e organização de ativos](/help/forms/using/import-export-forms-templates.md#folders-and-organizing-assets).
-1. Selecione Colar. A caixa de diálogo Colar é exibida. Se você estiver copiando e colando os fragmentos de documento no mesmo local, o sistema atribuirá automaticamente nomes e um título às novas cópias de letras, mas você poderá editar os títulos e nomes das letras.
+1. Select Copy. A interface exibe o ícone Colar. Você também pode optar por entrar em uma pasta antes de colar. Pastas diferentes podem conter ativos com os mesmos nomes. Para obter mais informações sobre pastas, consulte [Pastas e organização de ativos](/help/forms/using/import-export-forms-templates.md#folders-and-organizing-assets).
+1. Select Colar. A caixa de diálogo Colar é exibida. Se você estiver copiando e colando os fragmentos de documento no mesmo local, o sistema atribuirá automaticamente nomes e um título às novas cópias de letras, mas você poderá editar os títulos e nomes das letras.
 1. Se necessário, edite o Título e o Nome com os quais deseja salvar a cópia do fragmento do documento.
-1. Selecione Colar. A cópia do fragmento do documento é criada.
+1. Select Colar. A cópia do fragmento do documento é criada.

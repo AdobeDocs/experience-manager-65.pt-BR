@@ -49,8 +49,8 @@ Em resumo, a Caixa de entrada permite criar um aplicativo e gerenciar tarefas at
 ## Criar aplicativo {#create-application}
 
 1. Vá para a Caixa de Entrada do AEM em https://&#39;[server]:[port]&#39;/aem/inbox.
-1. Na interface da Caixa de Entrada, selecione **[!UICONTROL Criar > Aplicativo]**. A página Selecionar Aplicativo é exibida.
-1. Selecione um aplicativo e clique em **[!UICONTROL Criar]**. O formulário adaptável associado ao aplicativo é aberto. Preencha as informações no formulário adaptável e selecione **[!UICONTROL Enviar]**. Ele inicia o fluxo de trabalho associado e cria uma tarefa na Caixa de entrada do destinatário.
+1. Na interface da Caixa de Entrada, selecione **[!UICONTROL Criar > Aplicativo]**. A página Select Application é exibida.
+1. Select um aplicativo e clique em **[!UICONTROL Criar]**. O formulário adaptável associado ao aplicativo é aberto. Preencha as informações no formulário adaptável e selecione **[!UICONTROL Enviar]**. Ele inicia o fluxo de trabalho associado e cria uma tarefa na Caixa de entrada do destinatário.
 
 ## Gerencie tarefas {#manage-tasks}
 
@@ -60,17 +60,17 @@ Quando um fluxo de trabalho do Forms é acionado e você é um destinatário ou 
 
 As tarefas atribuídas a um grupo aparecem na Caixa de Entrada de todos os membros do grupo. Qualquer membro do grupo pode reivindicar essa tarefa ou delegá-la a outro membro do grupo. Para fazer isso:
 
-1. Selecione para selecionar a miniatura da tarefa. As opções para abrir ou delegar a tarefa são exibidas na parte superior.
+1. Select para selecionar a miniatura da tarefa. As opções para abrir ou delegar a tarefa são exibidas na parte superior.
 
    ![selecionar-tarefa](assets/select-task.png)
 
 1. Siga uma das seguintes opções:
 
-   * Para delegar a tarefa, selecione **[!UICONTROL Delegar]**. A Caixa De Diálogo Delegar Item É Aberta. Selecione um usuário, opcionalmente adicione um comentário e selecione **[!UICONTROL OK]**.
+   * Para delegar a tarefa, selecione **[!UICONTROL Delegar]**. A Caixa De Diálogo Delegar Item É Aberta. Select um usuário, opcionalmente adicione um comentário e selecione **[!UICONTROL OK]**.
 
    ![representante](assets/delegate.png)
 
-   * Para reivindicar a tarefa, selecione **[!UICONTROL Abrir]**. A caixa de diálogo Atribuir a si mesmo é aberta. Selecione **[!UICONTROL Prosseguir]** para declarar a tarefa. A tarefa solicitada aparece com você como o destinatário em sua Caixa de entrada.
+   * Para reivindicar a tarefa, selecione **[!UICONTROL Abrir]**. A caixa de diálogo Atribuir a si mesmo é aberta. Select **[!UICONTROL Continue]** para declarar a tarefa. A tarefa solicitada aparece com você como o destinatário em sua Caixa de entrada.
 
    ![declaração](assets/claim.png)
 
@@ -78,8 +78,8 @@ As tarefas atribuídas a um grupo aparecem na Caixa de Entrada de todos os membr
 
 Ao abrir uma tarefa, você pode exibir os detalhes da tarefa e executar as ações disponíveis. As ações disponíveis para uma tarefa são definidas na etapa Atribuir tarefa do fluxo de trabalho associado do Forms.
 
-1. Selecione para selecionar a miniatura da tarefa. As opções para abrir ou delegar a tarefa selecionada aparecem na parte superior.
-1. Selecione **Abrir** para exibir os detalhes da tarefa. A visualização detalhada da tarefa é aberta. Nesta exibição, é possível exibir detalhes da tarefa e trabalhar nela.
+1. Select para selecionar a miniatura da tarefa. As opções para abrir ou delegar a tarefa selecionada aparecem na parte superior.
+1. Select **Abrir** para exibir detalhes da tarefa. A visualização detalhada da tarefa é aberta. Nesta exibição, é possível exibir detalhes da tarefa e trabalhar nela.
 
    >[!NOTE]
    >
@@ -121,11 +121,11 @@ A barra de ferramentas Ações mostra todas as opções disponíveis para a tare
 A Caixa de entrada do AEM exibe somente tarefas ativas. Tarefas concluídas não aparecem na lista. No entanto, você pode usar os filtros da Caixa de entrada para filtrar tarefas com base em vários parâmetros, como tipo de tarefa, status e datas de início e término. Para exibir tarefas concluídas:
 
 1. Na Caixa de Entrada do AEM, selecione ![ativar/desativar painel lateral1](assets/toggle-side-panel1.png) para abrir o seletor de filtros.
-1. Selecione a opção **[!UICONTROL Status da tarefa]** e selecione **[!UICONTROL Concluído]**. Todas as tarefas concluídas são exibidas.
+1. Opção **[!UICONTROL Status da Tarefa]** do Select e selecione **[!UICONTROL Concluído]**. Todas as tarefas concluídas são exibidas.
 
    ![filtro](assets/filter.png)
 
-1. Selecione uma tarefa e clique em **[!UICONTROL Abrir]**.
+1. Select para selecionar uma tarefa e clique em **[!UICONTROL Abrir]**.
 
 A tarefa é aberta para exibir o documento ou o formulário adaptável associado à tarefa. Para formulários adaptáveis, a tarefa exibe o formulário adaptável somente leitura ou seu documento de registro do PDF, conforme configurado na guia Formulário/Documento da [etapa de fluxo de trabalho Atribuir tarefa](/help/sites-developing/workflows-step-ref.md).
 
@@ -133,7 +133,7 @@ A seção de detalhes da tarefa exibe informações como ação tomada, status d
 
 ![tarefa-concluída](assets/completed-task.png)
 
-A guia **[!UICONTROL Detalhes do Fluxo de Trabalho]** mostra cada etapa do fluxo de trabalho. Selecione **[!UICONTROL Exibir detalhes]** para obter informações detalhadas sobre uma etapa.
+A guia **[!UICONTROL Detalhes do Fluxo de Trabalho]** mostra cada etapa do fluxo de trabalho. Select **[!UICONTROL Exiba os detalhes]** de uma etapa para obter informações detalhadas.
 
 ![fluxo-de-trabalho-tarefa-concluído](assets/completed-task-workflow.png)
 
@@ -156,7 +156,7 @@ Um proprietário de modelo de fluxo de trabalho não pode exibir itens relaciona
      | allowExplicitSharing | allowExplicitSharing | BOOLEANO |
 
 
-   * Implante os índices por meio de um pacote do AEM. Você pode usar um projeto do [Arquétipo do AEM](https://experienceleague.adobe.com/docs/experience-manager-core-components/using/developing/archetype/using.html?lang=pt-BR) para criar um pacote do AEM implantável. Use o código de amostra a seguir para adicionar índices a um projeto do Arquétipo do AEM:
+   * Implante os índices por meio de um pacote do AEM. Você pode usar um projeto do [Arquétipo do AEM](https://experienceleague.adobe.com/docs/experience-manager-core-components/using/developing/archetype/using.html?lang=en) para criar um pacote do AEM implantável. Use o código de amostra a seguir para adicionar índices a um projeto do Arquétipo do AEM:
 
    ```Java
       .property("sharedWith", "sharedWith").type(TYPENAME_STRING).propertyIndex()
@@ -166,7 +166,7 @@ Um proprietário de modelo de fluxo de trabalho não pode exibir itens relaciona
       .property("allowExplicitSharing", "allowExplicitSharing").type(TYPENAME_BOOLEAN).propertyIndex()
    ```
 
-1. [Crie um Índice de Propriedade e defina-o como verdadeiro](https://experienceleague.adobe.com/docs/experience-manager-65/deploying/deploying/queries-and-indexing.html?lang=pt-BR#the-property-index).
+1. [Crie um Índice de Propriedade e defina-o como verdadeiro](https://experienceleague.adobe.com/docs/experience-manager-65/deploying/deploying/queries-and-indexing.html#the-property-index).
 
 1. Após configurar índices no CRX DE ou implantar por meio de um pacote, [reindexe o repositório](https://helpx.adobe.com/in/experience-manager/kb/HowToCheckLuceneIndex.html#Completelyrebuildtheindex).
 
