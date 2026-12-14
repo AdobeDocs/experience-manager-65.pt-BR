@@ -23,16 +23,16 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 1880cdd6fa659c17e8efb3854b9b9441ff22c2b2
+source-git-commit: 095cb8e03dc9de007ce81380c8688150d4ec94cb
 workflow-type: tm+mt
-source-wordcount: '593'
+source-wordcount: '594'
 ht-degree: 19%
 ---
 # Instalador de patch do AEM Forms JEE {#aem-forms-jee-patch-installer}
 
 >[!NOTE]
 >
->[Contate o Suporte](https://experienceleague.adobe.com/pt-br?support-solution=General&support-tab=home#support) para obter mais informações ou obter o patch.
+>[Contate o Suporte](https://experienceleague.adobe.com/?support-solution=General&support-tab=home#support) para obter mais informações ou obter o patch.
 
 ## Sobre o instalador de patch {#about-the-patch-installer}
 
@@ -42,7 +42,7 @@ O instalador de patch do AEM 6.5 Forms JEE inclui todos os problemas corrigidos 
 
 * AEM 6.5 Forms
 
-## Instalação e configuração do patch {#installing-and-configuring-the-patch}
+## Instalar e configurar o patch {#installing-and-configuring-the-patch}
 
 1. Faça backup da pasta &lt;*AEM_forms_root*>/deploy. Isso é necessário caso você decida desinstalar a correção rápida.
 1. Interrompa o servidor de aplicativos.
@@ -80,12 +80,12 @@ O instalador de patch do AEM 6.5 Forms JEE inclui todos os problemas corrigidos 
 
 1. **[Somente para Unix]:**
 
-   * A caixa de seleção **Iniciar Configuration Manager** está selecionada por padrão. Clique em **[!UICONTROL Concluído]** para executar o Gerenciador de Configurações instantaneamente ou para executar o **Gerenciador de Configurações** mais tarde, desmarque a opção **Iniciar Gerenciador de Configurações** antes de clicar em **[!UICONTROL Concluído]**. Você pode iniciar o **Configuration Manager** posteriormente usando o script apropriado no diretório `[AEM_forms_root]/configurationManager/bin`.
+   * O sistema marca a caixa de seleção **Iniciar Gerenciador de Configurações** por padrão. Clique em **[!UICONTROL Concluído]** para executar o Gerenciador de Configurações instantaneamente ou para executar o **Gerenciador de Configurações** mais tarde, desmarque a opção **Iniciar Gerenciador de Configurações** antes de clicar em **[!UICONTROL Concluído]**. Você pode iniciar o **Configuration Manager** posteriormente usando o script apropriado no diretório `[AEM_forms_root]/configurationManager/bin`.
 
-1. Dependendo do servidor de aplicativos, escolha um dos seguintes documentos e siga as instruções na seção *Configuração e implantação do AEM Forms*.
+1. Dependendo do servidor de aplicativos, escolha um dos seguintes documentos e siga as instruções na seção *Configuração e Implantação do AEM Forms*.
 
-   * [Instalação e implantação do AEM Forms para JBoss®](https://www.adobe.com/go/learn_aemforms_installJBoss_65_br)
-   * [Instalação e implantação do AEM Forms para WebSphere®](https://www.adobe.com/go/learn_aemforms_installWebSphere_65_br)
+   * [Instalação e implantação do AEM Forms para JBoss®](https://www.adobe.com/go/learn_aemforms_installJBoss_65)
+   * [Instalação e implantação do AEM Forms para WebSphere®](https://www.adobe.com/go/learn_aemforms_installWebSphere_65)
 
 1. (Somente JBoss®) Após instalar o patch e configurar o servidor, exclua tmp e diretórios de trabalho do servidor de aplicativos JBoss®.
 
@@ -93,7 +93,7 @@ O instalador de patch do AEM 6.5 Forms JEE inclui todos os problemas corrigidos 
 
 ### Configurações de SAML {#saml-configurations}
 
-Se você tiver a autenticação SAML configurada e estiver enfrentando problemas com grandes metadados IDP, faça o seguinte após instalar o patch:
+Se você tiver a autenticação SAML configurada e estiver com problemas com grandes metadados IDP, faça o seguinte após instalar o patch:
 
 1. Defina a seguinte propriedade do sistema no servidor de aplicativos:\
    `um.saml.enable.large.xml=true`
@@ -102,7 +102,7 @@ Se você tiver a autenticação SAML configurada e estiver enfrentando problemas
 
 >[!NOTE]
 >
-> É recomendável usar o comando &#39;Ctrl + C&#39; para reiniciar o SDK. Reiniciar o AEM SDK usando métodos alternativos, por exemplo, parar processos Java, pode levar a inconsistências no ambiente de desenvolvimento do AEM.
+> É recomendável usar o atalho de teclado &quot;Ctrl + C&quot; para interromper o SDK. Reiniciar o AEM SDK usando métodos alternativos, por exemplo, parar processos Java, causa inconsistências no ambiente de desenvolvimento do AEM.
 
 ## Módulos afetados {#impacted-modules}
 
@@ -110,4 +110,4 @@ Se você tiver a autenticação SAML configurada e estiver enfrentando problemas
 * Segurança de documentos
 * Foundation JEE
 
-[Entrar em contato com o suporte](https://experienceleague.adobe.com/pt-br?support-solution=General&support-tab=home#support)
+[Entrar em contato com o suporte](https://experienceleague.adobe.com/?support-solution=General&support-tab=home#support)
