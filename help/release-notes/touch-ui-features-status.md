@@ -21,16 +21,16 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 751e1826ed53df7522418e50a206f0fe622256a4
+source-git-commit: 0ebbe05729efef4b6dab6b77f7176ca7566a352d
 workflow-type: tm+mt
-source-wordcount: '1137'
-ht-degree: 14%
+source-wordcount: '1144'
+ht-degree: 13%
 ---
 # Status do recurso da interface de toque {#touch-ui-feature-status}
 
-Adobe Experience Manager (AEM) 6.4 em diante [A interface clássica está obsoleta](../release-notes/deprecated-removed-features.md). A Adobe não está mais fazendo aprimoramentos na interface clássica, e os usuários são incentivados a usar os novos recursos avançados disponíveis na interface habilitada para toque.
+Adobe Experience Manager (AEM) 6.4 em diante [A interface clássica está obsoleta](../release-notes/deprecated-removed-features.md). A Adobe não está mais fazendo aprimoramentos na interface clássica, e os usuários são incentivados a usar os novos recursos disponíveis na interface habilitada para toque.
 
-A partir da versão 6.0, o AEM apresentou uma nova interface chamada de &quot;interface habilitada para toque&quot; (chamada de &quot;interface de toque&quot;), alinhada ao [!DNL Adobe Experience Cloud] e às diretrizes gerais da interface do usuário do Adobe. Com a paridade de recursos quase atingida, isso se tornou a interface padrão no AEM com a interface herdada e orientada para desktop chamada de &quot;interface clássica&quot;.
+A partir da versão 6.0, o AEM apresentou uma nova interface chamada de &quot;interface habilitada para toque&quot; (chamada de &quot;interface de toque&quot;), alinhada ao [!DNL Adobe Experience Cloud] e às diretrizes gerais da interface do usuário do Adobe. Com a paridade de recursos quase atingida, essa interface se tornou a interface padrão no AEM com a interface herdada e orientada para desktop, chamada de &quot;interface clássica&quot;.
 
 Embora a maioria dos recursos esteja presente na interface habilitada para toque, há recursos que ainda não estão completos e serão adicionados em versões futuras.
 
@@ -44,7 +44,7 @@ Para obter recomendações para clientes que atualizaram para o AEM 6.5, consult
 
 >[!NOTE]
 >
->Essa lista se esforça para ser completa, mas não é exaustiva.
+>Esta lista deve ser completa, mas não é exaustiva.
 
 ## Legenda {#legend}
 
@@ -52,11 +52,11 @@ Para obter recomendações para clientes que atualizaram para o AEM 6.5, consult
 * **Principalmente**: o recurso está disponível na maioria das vezes na interface habilitada para toque.
 * **Ausente**: o recurso não está presente na interface habilitada para toque; a interface clássica deve ser usada para executar esta ação.
 * **Substituído**: o recurso foi substituído por uma nova implementação que funciona de forma diferente.
-* **Removido**: o recurso não existe mais na interface habilitada para toque e não será substituído.
+* **Removido**: o recurso não existe mais na interface habilitada para toque e não é substituído.
 
-## Status do recurso: Administrador do Sites {#feature-status-sites-admin}
+## Status do recurso: administração de sites {#feature-status-sites-admin}
 
-Esta é uma lista de recursos que o Administrador do Site da interface clássica (`/siteadmin`) possui e o status na interface habilitada para toque (`/sites.html`).
+Esta lista é um resumo dos recursos que o Administrador do Site da interface clássica (`/siteadmin`) possui e o status na interface habilitada para toque (`/sites.html`).
 
 | Destaque | Status | Comentar |
 |--- |--- |--- |
@@ -94,7 +94,7 @@ Esta é uma lista de recursos que o Administrador do Site da interface clássica
 
 ## Status do recurso: editor de páginas {#feature-status-page-editor}
 
-Esta é uma lista de recursos que o Editor de Páginas da interface clássica (`/cf#`) possui e o status na interface habilitada para toque (`/editor.html`).
+Esta lista é um resumo dos recursos que o Editor de Páginas da interface clássica (`/cf#`) possui e o status na interface habilitada para toque (`/editor.html`).
 
 | Destaque | Status | Comentar |
 |--- |--- |--- |
@@ -139,13 +139,13 @@ Esta é uma lista de recursos que o Editor de Páginas da interface clássica (`
 | Arraste o conteúdo para o espaço reservado do componente | Concluído |  |
 | Arraste o conteúdo diretamente para o espaço reservado parsys com a criação automática do componente | Concluído |  |
 
-## Status do recurso: editores de texto, tabela e imagem {#feature-status-text-table-and-image-editors}
+## Status do recurso: editor de texto, tabela e imagem {#feature-status-text-table-and-image-editors}
 
-Esta é uma lista de recursos que o Texto da interface clássica, a Tabela e o Editor de imagens têm e o status na interface habilitada para toque.
+Esta lista é um resumo dos recursos que o texto, a tabela e o editor de imagem da interface clássica têm e o status na interface habilitada para toque.
 
 | Destaque | Status | Comentar |
-|--- |--- |--- |
-| Editor de rich text | Concluído | Útil no local, na caixa de diálogo e em tela inteira. |
+| --- | --- | --- |
+| Editor de rich text | Concluído | Utilizável no local, na caixa de diálogo e em tela cheia. |
 | Ativar/desativar plug-ins do RTE | Concluído | Isso pode ser feito usando o [Editor de modelos](/help/sites-authoring/templates.md). |
 | Usar RTE para texto sem formatação | Concluído |  |
 | Plug-in RTE: links e âncora | Concluído |  |
@@ -175,9 +175,9 @@ Esta é uma lista de recursos que o Texto da interface clássica, a Tabela e o E
 | Plug-in IPE: Girar | Concluído |  |
 | Plug-in IPE: Zoom | Concluído |  |
 
-## Status do recurso: Ferramentas {#feature-status-tools}
+## Status do recurso: ferramentas {#feature-status-tools}
 
-Esta é uma lista de várias ferramentas que a interface clássica tem e o status na interface habilitada para toque.
+Esta lista é um resumo de várias ferramentas que a interface clássica inclui e o status na interface habilitada para toque.
 
 | Destaque | Status | Comentar |
 |--- |--- |--- |

@@ -1,6 +1,6 @@
 ---
-title: Instruções de instalação de patch do AEM Forms para o AEM Forms
-description: Instruções de instalação do pacote de serviços da AEM Forms para ambientes OSGi e JEE
+title: Instruções de instalação do AEM Forms Patch
+description: Instruções de instalação do pacote de serviços da AEM Forms para ambientes OSGi e JEE.
 solution: Experience Manager
 feature: Release Information
 role: User,Admin,Developer
@@ -21,17 +21,18 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 7d781d6f338b6f06230cf712b84080b92f600875
+source-git-commit: 24e0a5b3ec2d9d63a10e8e155788c1c8dfd6b9d4
 workflow-type: tm+mt
-source-wordcount: '2296'
-ht-degree: 14%
+source-wordcount: '2291'
+ht-degree: 15%
 ---
-# Instruções de instalação do AEM 6.5 Forms Service Pack {#aem-form-patch-installation-instructions}
+# instruções de instalação de patch do AEM Forms {#aem-forms-patch-installation-instructions}
+
 
 ## Informações da versão
 
 | Produto | Adobe Experience Manager 6.5 Forms |
-|---|---|
+| --- | --- |
 | Versão | 6.5.25.0 |
 | Tipo | Versão do pacote de serviços |
 | Data | 10 de junho de 2026 |
@@ -126,7 +127,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 1. Leia as informações de resumo do Service Pack e clique em **[!UICONTROL Avançar]**.
 1. Leia as informações no Resumo de pré-instalação e clique em **[!UICONTROL Instalar]**.
 1. Quando a instalação estiver concluída, clique em **[!UICONTROL Próximo]** para aplicar as atualizações de correção rápida aos arquivos instalados.
-1. **[Somente para Windows]:** Execute uma das seguintes etapas:
+1. **Somente para Windows:** Execute uma das seguintes etapas:
 
    * Desmarque a opção **Iniciar Gerenciador de Configurações** antes de clicar em **[!UICONTROL Concluído]**. Execute o **Configuration Manager** usando o arquivo **ConfigurationManager.bat** em `[aem-forms root]\configurationManager\bin`.
 
@@ -136,7 +137,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
      >
      >* Atualizar ou substituir o arquivo **ConfigurationManager.bat** ajuda a evitar a atualização manual dos arquivos .lax.
 
-1. **[Somente para Unix]:** O sistema marca a caixa de seleção **Iniciar Configuration Manager** por padrão. Clique em **[!UICONTROL Concluído]** para executar o Gerenciador de Configurações instantaneamente ou para executar o **Gerenciador de Configurações** mais tarde, desmarque a opção **Iniciar Gerenciador de Configurações** antes de clicar em **[!UICONTROL Concluído]**. Você pode iniciar o **Configuration Manager** posteriormente usando o script apropriado no diretório `[AEM_forms_root]/configurationManager/bin`.
+1. **Somente para Unix:** O sistema marca a caixa de seleção **Iniciar Gerenciador de Configurações** por padrão. Clique em **[!UICONTROL Concluído]** para executar o Gerenciador de Configurações instantaneamente ou para executar o **Gerenciador de Configurações** mais tarde, desmarque a opção **Iniciar Gerenciador de Configurações** antes de clicar em **[!UICONTROL Concluído]**. Você pode iniciar o **Configuration Manager** posteriormente usando o script apropriado no diretório `[AEM_forms_root]/configurationManager/bin`.
 
 1. Dependendo do servidor de aplicativos, escolha um dos seguintes documentos e siga as instruções na seção *Configuração e Implantação do AEM Forms*.
 
@@ -303,7 +304,7 @@ Há dois métodos diferentes que você pode usar para instalar o service pack [!
 
 +++
 
-## Resolução de problemas
+## Solução de problemas
 
 * Se a **Caixa de diálogo na interface do usuário do Gerenciador de Pacotes** existir durante a instalação do pacote de serviços, para acessar a implantação, aguarde os logs de erros estabilizarem. Aguarde os registros específicos relacionados à desinstalação do pacote do atualizador antes de confirmar se as instalações foram bem-sucedidas. Normalmente, esse problema ocorre no navegador Safari, mas pode ocorrer intermitentemente em qualquer navegador.
 
