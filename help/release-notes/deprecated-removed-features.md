@@ -21,10 +21,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: efd3c8e390cdbb5b5cc526906f7a2d756a978c21
+source-git-commit: c4ebc0b7aff095df852f918b1323a66412b19eb1
 workflow-type: tm+mt
-source-wordcount: '1909'
-ht-degree: 19%
+source-wordcount: '1902'
+ht-degree: 16%
 ---
 # Recursos obsoletos e removidos {#deprecated-and-removed-features}
 
@@ -33,20 +33,20 @@ Search&Promote is end-of-life September 1, 2022 | Assets | If a user does not ha
 |Adobe Search & Promote|The integration with Adobe Search & Promote is deprecated. Adobe does not plan to make further enhancements to the Search & Promote integration. Adobe Search & Promote integration remains fully supported while being deprecated.|||
 -->
 
-A Adobe avalia as funcionalidades do produto constantemente, para reinventar ou substituir recursos mais antigos por alternativas mais modernas, de forma a melhorar o valor do cliente em geral, sempre sob considerações cuidadosas de compatibilidade com versões anteriores.
+A Adobe avalia as funcionalidades do produto para atualizar ou substituir recursos mais antigos por alternativas modernas para melhorar o valor para o cliente, considerando a compatibilidade com as versões anteriores.
 
 Para comunicar a remoção ou substituição iminente dos recursos do Adobe Experience Manager (AEM), as seguintes regras aplicam-se:
 
 1. O anúncio sobre a descontinuidade é oferecido primeiro. Embora descontinuados, os recursos continuam disponíveis, mas não são mais aprimorados.
-1. A remoção de recursos descontinuados ocorre na versão principal a seguir, no mais tardar. A data de destino real para remoção será anunciada posteriormente.
+1. A remoção de recursos descontinuados ocorre na versão principal a seguir, no mais tardar. A data de destino real para remoção é anunciada posteriormente.
 
 Esse processo oferece a clientes ao menos um ciclo de versão para adaptar sua implementação a uma nova versão ou sucessor de uma funcionalidade descontinuada, antes da remoção.
 
 ## Recursos descontinuados {#deprecated-features}
 
-Esta seção lista os recursos e funcionalidades marcados como obsoletos no AEM 6.5. Geralmente, os recursos planejados para remoção em uma versão futura são definidos como obsoletos primeiro, com uma alternativa fornecida.
+Esta seção lista os recursos e funcionalidades marcados como obsoletos no AEM 6.5. Os recursos planejados para remoção em uma versão futura são definidos como obsoletos primeiro, com uma alternativa fornecida.
 
-Clientes devem analisar se usam o recurso/funcionalidade em sua implementação atual, bem como planejar a alteração de sua implementação para usar a alternativa fornecida.
+Os clientes são aconselhados a analisar se usam o recurso/funcionalidade em sua implantação atual. Eles devem fazer planos para alterar sua implementação para usar a alternativa fornecida.
 
 | Área | Destaque | Substituição | Versão (SP) |
 |---|---|---|---|
